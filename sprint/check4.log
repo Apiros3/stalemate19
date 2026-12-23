@@ -1,0 +1,35 @@
+Checking SprintGeo
+Checking SprintPlan
+Checking SprintCapture
+Checking SprintStatic
+Checking SprintPlain
+Checking SprintCheck
+Checking SprintPromotion
+Checking SprintFirst
+Checking SprintMoves
+Checking SprintGuide
+Checking SprintWalk
+Checking SprintTerminal
+Checking SprintEnd
+Checking FeePrefix
+Checking FeeOrigin
+Checking FeeRoute
+Checking FeeSparse
+Checking FeeTotal
+Checking FeeSolo
+Checking SprintMatch
+Checking SprintEngine
+Checking SprintPlugin
+Checking SprintPromotionEq
+Checking SprintGuideEq
+Checking SprintMoveEq
+Checking SprintWalkEq
+Checking SprintEndEq
+Checking SprintEq
+'Chess.Generator.Scan.Sprint.work_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Repair
+Checking SprintAssembly
+'Chess.Generator.Scan.Sprint.Cert.reduce_packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Sprint.Cert.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Sprint.Cert.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified 30 modules

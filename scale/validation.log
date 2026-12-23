@@ -1,0 +1,11 @@
+Window 17 archive rows in order 29825 distinct texts 29825
+Window 18 archive rows in order 189870 distinct texts 189870
+Replay modules 431 from pilot 59
+Pilot wall incl. 512 sampled even rows 224.156 s. Resumed run wall 2953.737 s.
+Distinct tasks CPU 18183.399 s. Maximum single-worker RSS 669148 KiB.
+Historical C++ recorded 2016.426 s. CPU / historical recorded time 9.018
+original 32-row median s 6.628481
+baseline 32-row median s 3.31577
+leaf 32-row median s 0.950529
+forestLarge.log tasks 16 CPU s 29.761 max worker KiB 621528
+coverageArchive.log tasks 2 CPU s 6.481 max worker KiB 731136

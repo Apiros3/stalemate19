@@ -1,0 +1,4 @@
+'Chess.Generator.Scan.Split.Example.subtree' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

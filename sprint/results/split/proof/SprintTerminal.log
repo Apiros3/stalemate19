@@ -1,0 +1,1 @@
+'Chess.Generator.Scan.Rapid.Sprint.terminal16_eq' depends on axioms: [propext, Quot.sound]

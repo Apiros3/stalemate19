@@ -1,0 +1,9 @@
+{"node": "CoverageRange000000", "wall": 2.01855, "cpu": 0.87746, "rss_KiB": 598736}
+{"node": "CoverageRange000005", "wall": 4.02657, "cpu": 1.62142, "rss_KiB": 600412}
+{"node": "CoverageRange000010", "wall": 10.38797, "cpu": 5.67638, "rss_KiB": 600328}
+{"node": "CoverageRange000015", "wall": 9.44031, "cpu": 5.52532, "rss_KiB": 599312}
+{"node": "Coverage", "wall": 0.78261, "cpu": 0.75425, "rss_KiB": 607624}
+Coverage.checked : part Replay.odd Replay.even 8 [0, 7, 6, 14, 0, 17, 21] = true
+'Coverage.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+Elapsed seconds 26.7

@@ -1,0 +1,3 @@
+'Chess.Generator.Scan.Sprint.Cert.reduce_packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Sprint.Cert.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Sprint.Cert.finish' depends on axioms: [propext, Classical.choice, Quot.sound]

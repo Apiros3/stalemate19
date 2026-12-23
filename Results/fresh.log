@@ -1,0 +1,534 @@
+Checked CheckOffers
+'Chess.Post.Check.Fast.table_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked CheckFast
+'Chess.Post.Check.Fast.checks_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked LineCore
+'BitSearch.Fast.Site.OK.shift' depends on axioms: [propext, Quot.sound]
+'BitSearch.Fast.Site.shift_bit' depends on axioms: [propext, Quot.sound]
+
+Checked LineStage
+'BitSearch.Fast.Site.Safe.lastValid' depends on axioms: [propext, Quot.sound]
+'BitSearch.Fast.Site.Safe.updated' depends on axioms: [propext, Quot.sound]
+
+Checked IdentityPop
+'BitSearch.Fast.Load.Wide.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked LineBytes
+'BitSearch.Fast.Site.Safe.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.Safe.kind' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked IdentityCount
+'BitSearch.Fast.Load.Wide.pop_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked LinePaid
+'BitSearch.Fast.Site.Safe.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked MatchFast
+'Chess.Post.Match.Scan.Fast.test_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked LinePaint
+'BitSearch.Fast.Site.Paint.all_ink' depends on axioms: [propext]
+
+Checked PlainPlan
+'Chess.Generator.Scan.Plain.Fast.unchanged' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Scan.Plain.Fast.group_any' depends on axioms: [propext, Quot.sound]
+
+Checked PlainFast
+'Chess.Generator.Scan.Plain.Fast.test_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked LineMasks
+'BitSearch.Fast.Site.Safe.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked LineGeo
+'BitSearch.Fast.Site.ep_grid' depends on axioms: [propext, Quot.sound]
+'BitSearch.Fast.Site.castle_grid' depends on axioms: [propext, Quot.sound]
+
+Checked PlainQuick
+'Chess.Generator.Scan.Plain.Fast.quick_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeCheck
+
+Checked ProbeGate
+'BitSearch.Correct.Physical.probe' depends on axioms: [propext, Quot.sound]
+
+Checked ProbePlain
+'BitSearch.Correct.Physical.plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.even_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeFold
+'BitSearch.Correct.Physical.simulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeLimit
+'BitSearch.Correct.Physical.restrict' depends on axioms: [propext, Quot.sound]
+
+Checked ProbeSeries
+'BitSearch.Correct.Physical.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeWalkFast
+'Chess.Generator.Scan.Rapid.walk_eq' depends on axioms: [propext, Quot.sound]
+
+Checked LineWhole
+'BitSearch.Fast.Site.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.Whole.layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked RapidBits
+'Chess.Generator.Scan.Rapid.needAt' depends on axioms: [propext, Quot.sound]
+
+Checked LineIssue
+'BitSearch.Fast.Site.Whole.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked LineEP
+'BitSearch.Fast.Site.Whole.newEP' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked LineRights
+'BitSearch.Fast.Site.Safe.flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.Safe.whiteLive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.Safe.kingLive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked LineInvariant
+'BitSearch.Fast.Site.Whole.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.geometryRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked RapidOffer
+'Chess.Generator.Scan.Rapid.emit_eq' depends on axioms: [propext, Quot.sound]
+
+Checked GeoStep
+'BitSearch.Fast.Site.Table.link' depends on axioms: [propext, Quot.sound]
+
+Checked ProbeImage
+'BitSearch.Correct.Physical.image_bytes' depends on axioms: [propext, Quot.sound]
+
+Checked GeoDecomp
+'BitSearch.Fast.Site.Table.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked GeoFold
+'BitSearch.Fast.Site.Table.built_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked GeoTrack
+'BitSearch.Fast.Site.Table.tracked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeScalar
+'BitSearch.Correct.Physical.aligned_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.start_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked GeoBetween
+'BitSearch.Fast.Site.Table.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.Table.possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeMotion
+'BitSearch.Correct.Physical.stationary' depends on axioms: [propext, Quot.sound]
+
+Checked ProbeMatch
+
+Checked GeoRule
+'BitSearch.Fast.Site.Table.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.actualRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.actualEquivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked IdentityEP
+'BitSearch.Correct.Physical.Aligned.sourceData' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.epStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked GeoApply
+'Chess.Generator.Scan.actualRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.minimum_after_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked IdentityBits
+'BitSearch.Correct.Physical.Flags.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Flags.eq_of_rights' depends on axioms: [propext, Quot.sound]
+
+Checked IdentityFlags
+'BitSearch.Correct.Physical.Aligned.flagStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked IdentityOwed
+'BitSearch.Correct.Physical.Aligned.owed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeEdit
+'BitSearch.Correct.Physical.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.type_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeDebit
+'BitSearch.Correct.Physical.debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeFields
+'BitSearch.Correct.Physical.takenFields' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked KindViews
+'BitSearch.Fast.Site.initial_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.toggle_kind' depends on axioms: [propext, Quot.sound]
+
+Checked KindPaint
+'BitSearch.Fast.Site.Layers.trace_layer' depends on axioms: [propext, Quot.sound]
+
+Checked ProbeAttempt
+
+Checked KindMasks
+'BitSearch.Fast.Site.Rich.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbePath
+
+Checked ProbePrice
+
+Checked KindReach
+'BitSearch.Correct.Physical.History.masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbePre
+
+Checked ProbeReach
+'BitSearch.Correct.Physical.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeCastles
+
+Checked ProbeBase
+
+Checked ProbeEnumerate
+'BitSearch.Correct.Physical.ordered_rows' depends on axioms: [propext, Quot.sound]
+
+Checked ProbeBridge
+'Chess.Generator.Scan.row_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeShape
+'BitSearch.Correct.Physical.rowTarget_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeMirror
+'BitSearch.Correct.Physical.matched_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeDecision
+'BitSearch.Correct.Physical.expected_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeSteps
+'BitSearch.Correct.Physical.emitted' depends on axioms: [propext, Quot.sound]
+
+Checked ProbeLaunch
+'BitSearch.Correct.Physical.launched' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeFinish
+'BitSearch.Correct.Physical.finish_collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeNumbers
+'BitSearch.Correct.Physical.pass_iff' depends on axioms: [propext, Quot.sound]
+
+Checked ProbeOrdinary
+'BitSearch.Correct.Physical.ordinary_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeEmit
+'BitSearch.Correct.Physical.generate_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeRound
+'BitSearch.Correct.Physical.round_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeUpdate
+'BitSearch.Correct.Physical.matchedChanges' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeTransit
+'BitSearch.Correct.Physical.Fort.transit_attack' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeValue
+'BitSearch.Correct.Physical.load_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.load_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeOffers
+'BitSearch.Correct.Physical.Fort.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeWalk
+'BitSearch.Correct.Physical.masks_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeSquares
+
+Checked ProbeCan
+'BitSearch.Correct.Physical.required_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.victim_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.retained_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeHome
+'BitSearch.Correct.Physical.home_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeTable
+
+Checked ProbeSource
+'BitSearch.Correct.Physical.source_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeAuthorise
+
+Checked ProbePermit
+'BitSearch.Correct.Physical.white_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeLoader
+'BitSearch.Correct.Physical.table_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.variants_loaded' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbePassage
+'BitSearch.Correct.Physical.attempt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeWords
+'BitSearch.Correct.Physical.Lists.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked RapidEndChecks
+'Chess.Generator.Scan.Rapid.finishDirect_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Rapid.endDirect_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Rapid.directChoices_eq' depends on axioms: [propext, Quot.sound]
+
+Checked RayBase
+
+Checked ProbeMasks
+'BitSearch.Correct.Physical.available_eq' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.requested_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeDouble
+
+Checked ProbeGroups
+'BitSearch.Correct.Physical.conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeSignal
+'BitSearch.Correct.Physical.observe' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeDest
+'BitSearch.Correct.Physical.numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.destination' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeBind
+'BitSearch.Correct.Physical.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked Ray0
+
+Checked ProbeTerminal
+'BitSearch.Correct.Physical.mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked Ray2
+
+Checked Ray1
+
+Checked Ray3
+
+Checked Ray4
+
+Checked Ray5
+
+Checked Ray6
+
+Checked ReserveGeo
+'Chess.Cpp.Victim.Exec.Fast.fires_iff' depends on axioms: [propext, Quot.sound]
+
+Checked ReservePeel
+'Chess.Cpp.Victim.Exec.Fast.Peel.trial_eq' depends on axioms: [propext, Quot.sound]
+
+Checked ReserveStep
+'Chess.Cpp.Victim.Exec.Fast.block_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ReservePath
+'Chess.Cpp.Victim.Exec.Fast.distances_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ReserveFast
+'Chess.Cpp.Victim.Exec.Fast.evaluateRow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked Ray7
+
+Checked RapidFee
+'Chess.Generator.Scan.Rapid.fastFee_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked RapidReady
+'Chess.Generator.Scan.Rapid.ready_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked SpeedPawns
+'Chess.Generator.Scan.Rapid.taken_eq' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Scan.Rapid.caps_eq' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Scan.Rapid.own_eq' depends on axioms: [propext, Quot.sound]
+
+Checked SpeedPrice
+'Chess.Generator.Scan.Rapid.cachedTotal_eq' depends on axioms: [propext, Quot.sound]
+
+Checked SpeedCalls
+'Chess.Generator.Scan.Rapid.calls_eq' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Scan.Rapid.kingSquares_eq' depends on axioms: [propext, Quot.sound]
+
+Checked RapidLayout
+'Chess.Generator.Scan.Rapid.asks_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StrikeKing
+'BitSearch.Correct.Physical.Aligned.kingAt' depends on axioms: [propext, Quot.sound]
+
+Checked RapidState
+'Chess.Generator.Scan.Rapid.packed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked RapidRun
+
+Checked RapidNumbers
+'Chess.Generator.Scan.Rapid.keep_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StrikeRays
+'BitSearch.Correct.Physical.Ray.exact_rays' depends on axioms: [propext, Quot.sound]
+
+Checked RapidProof
+'Chess.Generator.Scan.Rapid.process_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked RapidTight
+
+Checked RapidKing
+'Chess.Generator.Scan.Rapid.kingStep_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StrikeRender
+'BitSearch.Correct.Physical.render' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.prefields' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.preCastle' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.preEP' depends on axioms: [propext, Quot.sound]
+
+Checked StrikeMatch
+'BitSearch.Correct.Physical.Aligned.approach' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.promoted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.fortIndex' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.knownEP' depends on axioms: [propext, Quot.sound]
+
+Checked RapidAll
+'Chess.Generator.Scan.Rapid.runAll_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StrikeAfter
+'BitSearch.Correct.Physical.Aligned.afterMan' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StrikeRows
+'BitSearch.Fast.Site.Table.Look.second_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StrikeScan
+'BitSearch.Correct.Physical.Scan.attack_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeRights
+'BitSearch.Correct.Physical.Fort.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StrikeTable
+'BitSearch.Fast.Site.Table.Look.moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.Table.Look.takes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.Table.Look.blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeChoice
+'BitSearch.Correct.Physical.Fort.ref_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Fort.paired_action' depends on axioms: [propext, Quot.sound]
+
+Checked ProbeCastleJoin
+'BitSearch.Correct.Physical.Fort.castle_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked Ticket
+'Chess.Generator.Scan.Ticket.row_eq' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Scan.Ticket.leaf_ok' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Scan.Ticket.merge' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Scan.Ticket.audits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Ticket.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StrikeMath
+'BitSearch.Correct.Physical.hitEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.soldierEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked TicketCover
+'Chess.Generator.Scan.Ticket.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Ticket.bitMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Ticket.accelerated_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Ticket.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Ticket.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StrikeLocal
+'BitSearch.Correct.Physical.Palette.fromClear' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbePush
+'BitSearch.Correct.Physical.pawn_capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StrikeProof
+'BitSearch.Correct.Physical.betweenEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Palette.clearEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Palette.manEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeCandidate
+'BitSearch.Correct.Physical.pawn_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbePawns
+'BitSearch.Correct.Physical.pawn_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeCodes
+'BitSearch.Correct.Physical.mirror_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StrikeAttack
+'BitSearch.Correct.Physical.Palette.attackEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.checkEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeCastleEq
+'BitSearch.Correct.Physical.castleMoves_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeAim
+'BitSearch.Correct.Physical.target_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeMoves
+'BitSearch.Correct.Physical.moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StrikePost
+'BitSearch.Correct.Physical.Aligned.afterCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.rejectEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeClose
+'BitSearch.Correct.Physical.complete_of_king' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked TicketGraph
+'Chess.Generator.Scan.Ticket.Grid.propose_eq' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Scan.Ticket.Grid.make_eq' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Scan.Ticket.Grid.quick_eq' depends on axioms: [propext, Quot.sound]
+
+Checked ProbeMinimum
+theorem Chess.Generator.Scan.fast_minimum : Joint.checkTogether Physical.checkedRowTables Physical.checkedRowTables =
+    true →
+  accelerated = true → LeastStalemate 19 :=
+fun tables ok =>
+  Physical.complete_of_king
+    (fun {cfg} {r} geo x n v m t path h pre same pay => Physical.Aligned.afterCheck path h geo pre same pay) tables ok
+'Chess.Generator.Scan.fast_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked TicketRange
+'Chess.Generator.Scan.Ticket.all_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Ticket.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Ticket.rangeJoin' depends on axioms: [propext]
+
+Checked RapidBranch
+'Chess.Generator.Scan.Rapid.runChecks_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeEquivalence
+'Chess.Generator.Scan.restart_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.verify_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.accelerated_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked RapidSegments
+
+Checked TicketLocal
+'Chess.Generator.Scan.Ticket.liftPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Ticket.emptyPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked RapidCoverage
+'Chess.Generator.Scan.Rapid.portion_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Rapid.range_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Rapid.batch_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked TicketProbe
+
+Checked RapidMain
+
+Checked TicketQuick
+'Chess.Generator.Scan.Ticket.Quick.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Ticket.Quick.count_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked ProbeAll
+
+Checked TicketMain
+
+Checked TicketStatic
+'Chess.Generator.Scan.Ticket.tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked TicketComplete
+'Chess.Generator.Scan.Ticket.archive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Ticket.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.upper' does not depend on any axioms
+
+Checked TicketTransfer
+'Chess.Generator.Scan.Ticket.reference_archive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Ticket.original_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Strict checks passed: 162 modules. {'invariant': 51, 'simulation': 40, 'step': 15, 'value': 19, 'scale': 13, 'bridge': 3, 'plain': 6, 'rapid': 15}

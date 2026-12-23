@@ -1,0 +1,24 @@
+'Chess.Generator.Scan.Contrary.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chess.Generator.Scan.Contrary.failure : Ticket.cover Replay.odd Replay.even = false
+'Chess.Generator.Scan.Contrary.failure' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Chess.Generator.Scan.Contrary.gap : row ∈ generatedRows 18 ∧ ¬row ∈ Replay.even
+'Chess.Generator.Scan.Contrary.present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Contrary.gap' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Chess.Generator.Scan.Ticket.collisionExample' does not depend on any axioms
+'Chess.Generator.Scan.Ticket.minimum_if_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replay.minimum_if_distinct_covered (complete : distinctCover odd even = true) : LeastStalemate 19
+'Replay.minimum_if_distinct_covered' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Chess.Generator.Scan.Repair.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chess.Generator.Scan.Contrary.gap : Contrary.row ∈ generatedRows 18 ∧ ¬Contrary.row ∈ even
+Replay.old_coverage_fails : Ticket.cover odd even = false
+Replay.collision : Ticket.distinctTargets Contrary.row = false
+Replay.verified_row : verify 18 Contrary.row = true
+Replay.resolved_seed :
+  Contrary.witness.entries.all (Rapid.runChecks (Repair.test 17 odd) (Repair.test 18 even) Contrary.witness) = true
+Replay.minimum_if_distinct_covered (complete : Ticket.distinctCover odd even = true) : LeastStalemate 19
+Replay.minimum_if_fallback_passes (h : Repair.accelerated odd even = true) : LeastStalemate 19
+'Replay.old_coverage_fails' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Replay.collision' does not depend on any axioms
+'Replay.verified_row' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Replay.resolved_seed' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Replay.minimum_if_fallback_passes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

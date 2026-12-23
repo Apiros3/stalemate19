@@ -1,0 +1,1 @@
+'Chess.Post.Capture.Sprint.prices_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

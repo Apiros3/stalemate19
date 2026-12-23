@@ -1,0 +1,1 @@
+{"cpp": {"cpu": 0.176008, "wall": 0.17622004400004698, "peakKiB": 70552, "nodes": 1329014, "ns": 161989691, "calls": 40}, "lean": {"cpu": 0.431037, "wall": 0.43168931200011684, "peakKiB": 70680, "nodes": 1329014, "ns": 422006717, "calls": 40}, "input_sha256": "287a3f3e729ef42f98afc664ee936e53d9eabeec08ac098c3fe044b7f089f4d5"}

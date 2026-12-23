@@ -1,0 +1,5 @@
+{"split": true, "packed": true, "fused": false, "plies": 18, "row": 53325, "cpp_nodes": 5, "rep": 0, "status": "pass", "wall_s": 23.928, "cpu_s": 16.513, "peak_KiB": 1006080, "returncode": 0}
+{"split": true, "packed": true, "fused": false, "plies": 17, "row": 8459, "cpp_nodes": 10, "rep": 0, "status": "pass", "wall_s": 32.575, "cpu_s": 31.446, "peak_KiB": 1342716, "returncode": 0}
+{"split": true, "packed": true, "fused": false, "plies": 18, "row": 1204, "cpp_nodes": 10, "rep": 0, "status": "pass", "wall_s": 16.839, "cpu_s": 16.756, "peak_KiB": 1177480, "returncode": 0}
+{"split": true, "packed": true, "fused": false, "plies": 17, "row": 122, "cpp_nodes": 20, "rep": 0, "status": "pass", "wall_s": 34.881, "cpu_s": 34.886, "peak_KiB": 1725280, "returncode": 0}
+{"split": true, "packed": true, "fused": false, "plies": 18, "row": 17252, "cpp_nodes": 20, "rep": 0, "status": "pass", "wall_s": 48.97, "cpu_s": 48.894, "peak_KiB": 1689960, "returncode": 0}

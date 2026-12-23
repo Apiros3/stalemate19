@@ -1,0 +1,69 @@
+{"name": "Block17L00000", "level": 0, "wall": 28.0933, "cpu": 27.56095, "rss_KiB": 572036}
+{"name": "Block17L00001", "level": 0, "wall": 27.26493, "cpu": 26.92902, "rss_KiB": 571548}
+{"name": "Block17L00002", "level": 0, "wall": 35.90427, "cpu": 35.28779, "rss_KiB": 571580}
+{"name": "Block17L00003", "level": 0, "wall": 30.84015, "cpu": 30.46411, "rss_KiB": 596748}
+{"name": "Block17L00004", "level": 0, "wall": 30.63474, "cpu": 30.17312, "rss_KiB": 572316}
+{"name": "Block17L00005", "level": 0, "wall": 36.99536, "cpu": 35.62773, "rss_KiB": 597624}
+{"name": "Block17L00006", "level": 0, "wall": 35.07155, "cpu": 33.87907, "rss_KiB": 597600}
+{"name": "Block17L00007", "level": 0, "wall": 30.17262, "cpu": 28.70179, "rss_KiB": 597444}
+{"name": "Block17L00008", "level": 0, "wall": 34.1465, "cpu": 32.71822, "rss_KiB": 597220}
+{"name": "Block17L00009", "level": 0, "wall": 31.51577, "cpu": 30.29665, "rss_KiB": 597472}
+{"name": "Block17L00010", "level": 0, "wall": 38.56264, "cpu": 38.24534, "rss_KiB": 597764}
+{"name": "Block17L00011", "level": 0, "wall": 40.73262, "cpu": 40.53106, "rss_KiB": 597808}
+{"name": "Block17L00012", "level": 0, "wall": 25.38588, "cpu": 25.24253, "rss_KiB": 597816}
+{"name": "Block17L00013", "level": 0, "wall": 38.39816, "cpu": 38.13452, "rss_KiB": 597508}
+{"name": "Block17L00014", "level": 0, "wall": 35.12581, "cpu": 34.8354, "rss_KiB": 597348}
+{"name": "Block17L00015", "level": 0, "wall": 36.17942, "cpu": 36.01006, "rss_KiB": 597816}
+{"name": "Block17L00016", "level": 0, "wall": 33.40267, "cpu": 33.23004, "rss_KiB": 597440}
+{"name": "Block17L00017", "level": 0, "wall": 32.34121, "cpu": 32.28769, "rss_KiB": 597568}
+{"name": "Block17L00018", "level": 0, "wall": 37.77719, "cpu": 37.67614, "rss_KiB": 597768}
+{"name": "Block17L00019", "level": 0, "wall": 28.59954, "cpu": 28.47048, "rss_KiB": 597724}
+{"name": "Block17L00020", "level": 0, "wall": 41.66151, "cpu": 41.55427, "rss_KiB": 597524}
+{"name": "Block17L00021", "level": 0, "wall": 34.48166, "cpu": 34.33946, "rss_KiB": 597568}
+{"name": "Block17L00022", "level": 0, "wall": 30.17485, "cpu": 30.12598, "rss_KiB": 596976}
+{"name": "Block17L00023", "level": 0, "wall": 31.06604, "cpu": 31.02245, "rss_KiB": 597540}
+{"name": "Block17L00024", "level": 0, "wall": 34.71096, "cpu": 34.55041, "rss_KiB": 597624}
+{"name": "Block17L00025", "level": 0, "wall": 27.61583, "cpu": 27.47407, "rss_KiB": 597392}
+{"name": "Block17L00026", "level": 0, "wall": 25.4712, "cpu": 25.39311, "rss_KiB": 597804}
+{"name": "Block17L00027", "level": 0, "wall": 28.06666, "cpu": 28.02301, "rss_KiB": 597628}
+{"name": "Block17L00028", "level": 0, "wall": 28.03487, "cpu": 27.83399, "rss_KiB": 597496}
+{"name": "Block17L00029", "level": 0, "wall": 3.95506, "cpu": 3.95106, "rss_KiB": 597388}
+{"name": "Block18L00000", "level": 0, "wall": 37.23931, "cpu": 37.10339, "rss_KiB": 600112}
+{"name": "Branch17B00000", "level": 1, "wall": 0.53334, "cpu": 0.50777, "rss_KiB": 570216}
+{"name": "Branch17B00001", "level": 1, "wall": 0.47593, "cpu": 0.47866, "rss_KiB": 570872}
+{"name": "Branch17B00002", "level": 1, "wall": 0.56394, "cpu": 0.54498, "rss_KiB": 581208}
+{"name": "Branch17B00003", "level": 1, "wall": 0.69379, "cpu": 0.66148, "rss_KiB": 581536}
+{"name": "Branch17B00004", "level": 1, "wall": 0.54248, "cpu": 0.53668, "rss_KiB": 581464}
+{"name": "Branch17B00005", "level": 1, "wall": 0.58811, "cpu": 0.55785, "rss_KiB": 581724}
+{"name": "Branch17B00006", "level": 1, "wall": 0.61908, "cpu": 0.60908, "rss_KiB": 581720}
+{"name": "Branch17B00007", "level": 1, "wall": 0.57105, "cpu": 0.56055, "rss_KiB": 581784}
+{"name": "Branch17B00008", "level": 1, "wall": 0.65847, "cpu": 0.6195, "rss_KiB": 581728}
+{"name": "Branch17B00009", "level": 1, "wall": 0.63516, "cpu": 0.62058, "rss_KiB": 581720}
+{"name": "Branch17B00010", "level": 1, "wall": 0.47424, "cpu": 0.46477, "rss_KiB": 581724}
+{"name": "Branch17B00011", "level": 1, "wall": 0.47615, "cpu": 0.46897, "rss_KiB": 581732}
+{"name": "Branch17B00012", "level": 1, "wall": 0.58717, "cpu": 0.56775, "rss_KiB": 581728}
+{"name": "Branch17B00013", "level": 1, "wall": 0.62245, "cpu": 0.58137, "rss_KiB": 583804}
+{"name": "Branch17B00014", "level": 1, "wall": 0.48965, "cpu": 0.48302, "rss_KiB": 583732}
+{"name": "Branch17B00015", "level": 2, "wall": 0.39319, "cpu": 0.37165, "rss_KiB": 578284}
+{"name": "Branch17B00016", "level": 2, "wall": 0.68027, "cpu": 0.6636, "rss_KiB": 579972}
+{"name": "Branch17B00017", "level": 2, "wall": 0.69043, "cpu": 0.67864, "rss_KiB": 579596}
+{"name": "Branch17B00018", "level": 2, "wall": 0.61629, "cpu": 0.59657, "rss_KiB": 582052}
+{"name": "Branch17B00019", "level": 2, "wall": 0.38713, "cpu": 0.3627, "rss_KiB": 581144}
+{"name": "Branch17B00020", "level": 2, "wall": 0.40183, "cpu": 0.38977, "rss_KiB": 583052}
+{"name": "Branch17B00021", "level": 2, "wall": 0.39749, "cpu": 0.38494, "rss_KiB": 583048}
+{"name": "Branch17B00022", "level": 3, "wall": 0.32124, "cpu": 0.31909, "rss_KiB": 578176}
+{"name": "Branch17B00023", "level": 3, "wall": 0.32511, "cpu": 0.30453, "rss_KiB": 578172}
+{"name": "Branch17B00024", "level": 3, "wall": 0.51561, "cpu": 0.48953, "rss_KiB": 578840}
+{"name": "Branch17B00025", "level": 3, "wall": 0.30661, "cpu": 0.30383, "rss_KiB": 578992}
+{"name": "Branch17B00026", "level": 4, "wall": 0.64026, "cpu": 0.54277, "rss_KiB": 560404}
+{"name": "Branch17B00027", "level": 4, "wall": 0.57979, "cpu": 0.5544, "rss_KiB": 559340}
+{"name": "Branch17B00028", "level": 5, "wall": 0.45399, "cpu": 0.45093, "rss_KiB": 585352}
+{"name": "Replay", "level": 6, "wall": 2.73121, "cpu": 2.71456, "rss_KiB": 636200}
+{"tasks": 61, "wall": 224.156, "cpu": 995.063, "peak_worker_KiB": 636200}
+Branch17B00028.count : Branch17B00028.rows.length = 29825
+Block18L00000.count : Block18L00000.rows.length = 512
+'Replay.oddAudit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Replay.evenAudit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Replay.finish' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Replay.combined' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+

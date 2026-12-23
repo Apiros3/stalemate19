@@ -1,0 +1,2 @@
+'Chess.Generator.Scan.Split.KernelSlice.vectors' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Scan.Split.KernelSlice.slice' depends on axioms: [propext, Classical.choice, Quot.sound]

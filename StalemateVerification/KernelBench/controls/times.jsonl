@@ -1,0 +1,6 @@
+{"packed": false, "fused": false, "plies": 17, "row": 8, "cpp_nodes": 0, "rep": 0, "status": "pass", "wall_s": 0.791, "cpu_s": 0.767, "peak_KiB": 471352, "returncode": 0}
+{"packed": false, "fused": false, "plies": 18, "row": 57, "cpp_nodes": 0, "rep": 0, "status": "pass", "wall_s": 0.66, "cpu_s": 0.615, "peak_KiB": 473824, "returncode": 0}
+{"packed": false, "fused": false, "plies": 17, "row": 41, "cpp_nodes": 1, "rep": 0, "status": "pass", "wall_s": 8.557, "cpu_s": 8.494, "peak_KiB": 1250312, "returncode": 0}
+{"packed": false, "fused": false, "plies": 18, "row": 608, "cpp_nodes": 1, "rep": 0, "status": "pass", "wall_s": 10.782, "cpu_s": 9.708, "peak_KiB": 1423232, "returncode": 0}
+{"packed": false, "fused": false, "plies": 17, "row": 384, "cpp_nodes": 2, "rep": 0, "status": "memory", "wall_s": 12.319, "cpu_s": 10.691, "peak_KiB": 1794076, "returncode": -9}
+{"packed": false, "fused": false, "plies": 18, "row": 770, "cpp_nodes": 2, "rep": 0, "status": "pass", "wall_s": 15.043, "cpu_s": 13.291, "peak_KiB": 1737332, "returncode": 0}

@@ -1,0 +1,74 @@
+Checking IdentityPop
+'BitSearch.Fast.Load.Wide.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking IdentityCount
+'BitSearch.Fast.Load.Wide.pop_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking IdentityEP
+'BitSearch.Correct.Physical.Aligned.sourceData' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.epStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking IdentityBits
+'BitSearch.Correct.Physical.Flags.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Flags.eq_of_rights' depends on axioms: [propext, Quot.sound]
+Checking IdentityFlags
+'BitSearch.Correct.Physical.Aligned.flagStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking IdentityOwed
+'BitSearch.Correct.Physical.Aligned.owed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking KindViews
+'BitSearch.Fast.Site.initial_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.toggle_kind' depends on axioms: [propext, Quot.sound]
+Checking KindPaint
+'BitSearch.Fast.Site.Layers.trace_layer' depends on axioms: [propext, Quot.sound]
+Checking KindMasks
+'BitSearch.Fast.Site.Rich.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking KindReach
+'BitSearch.Correct.Physical.History.masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StrikeRows
+'BitSearch.Fast.Site.Table.Look.second_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StrikeTable
+'BitSearch.Fast.Site.Table.Look.moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.Table.Look.takes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.Site.Table.Look.blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StrikeScan
+'BitSearch.Correct.Physical.Scan.attack_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StrikeKing
+'BitSearch.Correct.Physical.Aligned.kingAt' depends on axioms: [propext, Quot.sound]
+Checking StrikeMath
+'BitSearch.Correct.Physical.hitEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.soldierEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StrikeRender
+'BitSearch.Correct.Physical.render' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.prefields' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.preCastle' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.preEP' depends on axioms: [propext, Quot.sound]
+Checking StrikeLocal
+'BitSearch.Correct.Physical.Palette.fromClear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StrikeMatch
+'BitSearch.Correct.Physical.Aligned.approach' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.promoted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.fortIndex' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.knownEP' depends on axioms: [propext, Quot.sound]
+Checking StrikeAfter
+'BitSearch.Correct.Physical.Aligned.afterMan' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RayBase
+Checking Ray0
+Checking Ray1
+Checking Ray2
+Checking Ray3
+Checking Ray4
+Checking Ray5
+Checking Ray6
+Checking Ray7
+Checking StrikeRays
+'BitSearch.Correct.Physical.Ray.exact_rays' depends on axioms: [propext, Quot.sound]
+Checking StrikeProof
+'BitSearch.Correct.Physical.betweenEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Palette.clearEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Palette.manEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StrikeAttack
+'BitSearch.Correct.Physical.Palette.attackEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.checkEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StrikePost
+'BitSearch.Correct.Physical.Aligned.afterCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.Physical.Aligned.rejectEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+32 attack and interpretation modules checked.

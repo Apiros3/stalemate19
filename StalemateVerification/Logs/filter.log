@@ -1,0 +1,38 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking FilterPeople.lean
+'Chess.Post.Persons.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.Persons.genuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterGroups.lean
+'Chess.Post.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterOrder.lean
+'Chess.Post.Route.compiled' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterRoute.lean
+'Chess.Post.Back.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterPass.lean
+'Chess.Post.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterHome.lean
+'Chess.Post.home_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterLedger.lean
+'Chess.Post.total_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterBound.lean
+'Chess.Post.budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterCredit.lean
+'Chess.Post.capture_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterZero.lean
+'Chess.Post.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterOpen.lean
+'Chess.Post.opened' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterWeighted.lean
+'Chess.Post.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterMatch.lean
+'Chess.Post.Match.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterGo.lean
+'Chess.Post.Match.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterForbidden.lean
+'Chess.Post.Match.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.Match.Geometry.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FilterFiles.lean
+'Chess.Post.Match.assign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.Pipeline.retains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]

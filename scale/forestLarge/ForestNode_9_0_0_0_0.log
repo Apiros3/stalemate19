@@ -1,0 +1,2 @@
+ForestNode_9_0_0_0_0.checked : part [] [] 9 [0, 0, 0, 0] = true
+'ForestNode_9_0_0_0_0.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

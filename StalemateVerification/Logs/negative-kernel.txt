@@ -1,0 +1,5 @@
+'Chess.Cpp.NegativePrice.walls' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.NegativePrice.funding' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.NegativePrice.focus' depends on axioms: [propext]
+'Chess.Cpp.NegativePrice.certifiedPrices' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.NegativePrice.rejected' depends on axioms: [propext]

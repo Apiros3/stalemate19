@@ -1,0 +1,1 @@
+'Block17L00003.valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

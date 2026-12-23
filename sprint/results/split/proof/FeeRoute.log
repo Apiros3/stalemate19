@@ -1,0 +1,1 @@
+'Chess.Generator.Scan.Rapid.Origin.table_eq' depends on axioms: [propext, Quot.sound]

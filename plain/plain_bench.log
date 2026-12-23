@@ -1,0 +1,52 @@
+'Chess.Generator.Scan.Plain.Fast.unchanged' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Scan.Plain.Fast.group_any' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Scan.Plain.Fast.test_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Plain.Fast.quick_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.Match.Scan.Fast.test_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.Check.Fast.table_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.Check.Fast.checks_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+weight optimized row 1 result false wall_us 1716
+weight optimized row 2 result false wall_us 7690
+weight optimized row 3 result true wall_us 96528
+weight optimized row 4 result false wall_us 20239
+weight optimized row 5 result false wall_us 1649
+weight optimized row 6 result false wall_us 7429
+weight optimized row 7 result false wall_us 13519
+weight optimized row 8 result false wall_us 10363
+weight optimized total_cpu_s 0.173633
+weight original row 1 result false wall_us 103879
+weight original row 2 result false wall_us 129921
+weight original row 3 result true wall_us 250278
+weight original row 4 result false wall_us 131187
+weight original row 5 result false wall_us 127838
+weight original row 6 result false wall_us 70915
+weight original row 7 result false wall_us 207228
+weight original row 8 result false wall_us 75837
+weight original total_cpu_s 1.108431
+weight speedup 6.38x
+match optimized row 1 result true wall_us 21403
+match optimized row 2 result true wall_us 22695
+match optimized total_cpu_s 0.051309
+match original row 1 result true wall_us 1168946
+match original row 2 result true wall_us 1176958
+match original total_cpu_s 2.217642
+match speedup 43.22x
+plain optimized row 1 result true wall_us 19523
+plain optimized row 2 result true wall_us 23431
+plain optimized row 3 result true wall_us 19585
+plain optimized row 4 result true wall_us 21447
+plain optimized row 5 result true wall_us 48442
+plain optimized row 6 result true wall_us 46744
+plain optimized row 7 result true wall_us 44860
+plain optimized row 8 result true wall_us 34876
+plain optimized total_cpu_s 0.239273
+plain original row 1 result true wall_us 94843
+plain original row 2 result true wall_us 667404
+plain original row 3 result true wall_us 85835
+plain original row 4 result true wall_us 690085
+plain original row 5 result true wall_us 4152516
+plain original row 6 result true wall_us 30249071
+plain original row 7 result true wall_us 3688309
+plain original row 8 result true wall_us 35602178
+plain original total_cpu_s 67.337339
+plain speedup 281.42x

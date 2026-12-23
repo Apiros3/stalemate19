@@ -1,0 +1,30 @@
+mode 3, batch (false, 8), prefix [-1, 9, 17, 11]
+ok true, time 288125 μs, count 0
+
+real	0m0.510s
+user	0m0.224s
+sys	0m0.009s
+mode 4, batch (false, 8), prefix [-1, 9, 17, 11]
+ok true, time 0 μs, count 25797
+
+real	0m0.523s
+user	0m0.235s
+sys	0m0.000s
+mode 0, batch (false, 8), prefix [-1, 9, 17, 11]
+ok true, time 8682413 μs, count 0
+
+real	0m8.828s
+user	0m3.940s
+sys	0m0.000s
+mode 1, batch (false, 8), prefix [-1, 9, 17, 11]
+ok true, time 568435 μs, count 0
+
+real	0m0.696s
+user	0m0.309s
+sys	0m0.000s
+mode 2, batch (false, 8), prefix [-1, 9, 17, 11]
+ok true, time 7291419 μs, count 0
+
+real	0m7.403s
+user	0m3.596s
+sys	0m0.008s

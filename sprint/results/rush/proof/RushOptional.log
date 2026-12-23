@@ -1,0 +1,1 @@
+'Chess.Generator.Scan.Sprint.BoardView.rapidSimple_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

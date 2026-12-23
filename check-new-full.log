@@ -1,0 +1,173 @@
+Checked BitGeometry
+Checked PostRook
+'Chess.Post.Guard.balance_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked BitBoard
+Checked BitSearch
+Checked PostReserve
+'Chess.Post.Guard.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.Guard.reserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.Guard.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked BitNeed
+'BitSearch.Correct.need_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.single_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked BitLayout
+Checked Fast
+Checked BitCosts
+'BitSearch.Correct.unit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.bill_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.dNeed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked BBasic
+'BitSearch.Fast.reach64' depends on axioms: [propext, Quot.sound]
+
+Checked BitMemo
+'BitSearch.Memo.same_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Memo.Same.digits' depends on axioms: [propext, Quot.sound]
+'BitSearch.Memo.Stored.history' depends on axioms: [propext, Quot.sound]
+'BitSearch.Memo.Stored.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked FastBench
+Checked BitMemoSound
+'BitSearch.Memo.Same.key' depends on axioms: [propext, Quot.sound]
+'BitSearch.Memo.Same.answer' depends on axioms: [propext, Quot.sound]
+'BitSearch.Memo.safe_below' depends on axioms: [propext, Quot.sound]
+'BitSearch.Memo.no_false_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Memo.discharged' depends on axioms: [propext, Quot.sound]
+
+Checked BitStart
+'BitSearch.Correct.start_need' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked PostDistance
+'Chess.Post.Tables.ride_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.Tables.pawn_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked FastBoardProof
+'BitSearch.Fast.quiet_eq' depends on axioms: [propext, Quot.sound]
+'BitSearch.Fast.make_eq' depends on axioms: [propext, Quot.sound]
+'BitSearch.Fast.inCheck_eq' depends on axioms: [propext, Quot.sound]
+
+Checked MaskLimit
+'BitSearch.Fast.clear16' depends on axioms: [propext, Quot.sound]
+
+Checked BitCut
+'BitSearch.Correct.go_need' depends on axioms: [propext, Quot.sound]
+
+Checked FastGroupProof
+'BitSearch.Fast.inspect_eq' depends on axioms: [propext, Quot.sound]
+'BitSearch.Fast.blackMask_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked PostWeighted
+'Chess.Post.Tables.officer_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked PostGuard
+'Chess.Post.Guard.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked Reach
+'BitSearch.Fast.must_eq' depends on axioms: [propext, Quot.sound]
+
+Checked BitLayer
+'BitSearch.Correct.go_succ' depends on axioms: [propext, Quot.sound]
+
+Checked Stream
+'BitSearch.Fast.targets_ok' depends on axioms: [propext, Quot.sound]
+
+Checked PostFloor
+'Chess.Post.Tables.low_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked StreamOrder
+'BitSearch.Fast.order' depends on axioms: [propext, Quot.sound]
+
+Checked BitMove
+'BitSearch.Correct.expand_eq' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.choose_natural' depends on axioms: [propext, Quot.sound]
+
+Checked BitMemoRender
+'BitSearch.Memo.encode_ready' depends on axioms: [propext, Quot.sound]
+
+Checked BitVisit
+'BitSearch.Correct.unfold_go' depends on axioms: [propext, Quot.sound]
+
+Checked StreamProof
+'BitSearch.Fast.abstract_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.gen_eq' depends on axioms: [propext, Quot.sound]
+'BitSearch.Fast.raw_eq' depends on axioms: [propext, Quot.sound]
+'BitSearch.Fast.stream_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked PostMetrics
+'Chess.Post.Tables.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked BitTraversal
+'BitSearch.Correct.visit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked FastDiscard
+'BitSearch.Fast.white_prefilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.black_prefilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked PostRates
+'Chess.Post.Tables.static' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked CacheTransfer
+'BitSearch.Memo.runDFS_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Memo.cached_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked PostInput
+'Chess.Post.Match.input_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.Match.forbidden_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked PostJobs
+'Chess.Post.Match.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked PostImprove
+'Chess.Post.Tables.officer_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked PostMoves
+'Chess.Post.Match.distance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked BitGate
+'BitSearch.Correct.gate_eq' depends on axioms: [propext, Quot.sound]
+
+Checked PostBills
+'Chess.Post.Match.bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.Match.black_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked BitSimulation
+'BitSearch.Correct.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.simulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked BitCached
+'BitSearch.Correct.member_depth' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.scan_pair' depends on axioms: [propext, Quot.sound]
+
+Checked BitMemoDFS
+'BitSearch.Correct.simulate_memo' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked PostPipeline
+'Chess.Post.details' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.minimum_configured' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked PostGet
+'Chess.Post.Tables.affordable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked CheckHomes
+Checked BitRun
+'BitSearch.Correct.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.even_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.even_cached' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked BitCriterion
+'BitSearch.Correct.restart_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.files' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked BitFileCheck
+'BitSearch.Correct.initial_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Correct.rates_of_checks' depends on axioms: [propext, Quot.sound]
+'BitSearch.Correct.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked Interface
+'BitSearch.Fast.delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.archive_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Strict verification passed for 51 modules including original BitGeometry, BitBoard and BitSearch.

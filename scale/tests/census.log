@@ -1,0 +1,5 @@
+'large_size' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+9 [0, 0, 0, 0, 3] (some 671)
+9 [0, 0, 0, 0] (some 55866)
+9 [0, 0, 0] (some 637686)
+8 [0, 7, 6, 14, 0, 17, 21] (some 6)

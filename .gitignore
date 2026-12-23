@@ -1,0 +1,28 @@
+# Local Lean and native builds
+/.checked/
+/.formal/
+/.extension/
+/StalemateVerification/.build/
+/scale/out/
+/rapid/out/
+/sprint/out/
+/sprint/runner/proof/
+*.olean
+*.ilean
+*.o
+*.so
+*.stamp
+*.lock
+__pycache__/
+*.pyc
+
+# Proof sources and logs generated during replay and coverage
+/scale/proofAll/Block*
+/scale/proofAll/Branch*
+/scale/proofFast/
+/value/loaderProof/CheckLoad*
+/scale/proofPrefix/
+/scale/prefixCoverage/
+/value/pilotTables/
+/sprint/runs/
+.DS_Store

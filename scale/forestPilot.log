@@ -1,0 +1,21 @@
+Leaves 12 joins 4
+{"node": "ForestLeaf_9_0_0_0_0R0C3", "wall": 1.66942, "cpu": 1.10454, "rss_KiB": 609732}
+{"node": "ForestLeaf_9_0_0_0_0_3R0C9", "wall": 2.16257, "cpu": 1.13756, "rss_KiB": 607840}
+{"node": "ForestLeaf_9_0_0_0_0_3_9R0C12", "wall": 2.55733, "cpu": 1.16904, "rss_KiB": 606312}
+{"node": "ForestLeaf_9_0_0_0_0_3_9R12C6", "wall": 2.20957, "cpu": 1.00171, "rss_KiB": 608084}
+{"node": "ForestLeaf_9_0_0_0_0_3R10C12", "wall": 2.66536, "cpu": 1.17891, "rss_KiB": 606204}
+{"node": "ForestLeaf_9_0_0_0_0_3R22C7", "wall": 3.00521, "cpu": 1.32674, "rss_KiB": 607880}
+{"node": "ForestLeaf_9_0_0_0_0R4C12", "wall": 1.88091, "cpu": 1.25262, "rss_KiB": 609880}
+{"node": "ForestLeaf_9_0_0_0_0R16C12", "wall": 2.32625, "cpu": 1.39586, "rss_KiB": 608768}
+{"node": "ForestLeaf_9_0_0_0_0R28C6", "wall": 2.34112, "cpu": 1.04066, "rss_KiB": 609800}
+{"node": "ForestLeaf_9_0_0_0R1C12", "wall": 5.1502, "cpu": 3.07835, "rss_KiB": 605844}
+{"node": "ForestLeaf_9_0_0_0R13C12", "wall": 11.55915, "cpu": 9.0706, "rss_KiB": 607816}
+{"node": "ForestLeaf_9_0_0_0R25C9", "wall": 2.33705, "cpu": 1.85329, "rss_KiB": 609736}
+{"node": "ForestNode_9_0_0_0_0_3_9", "wall": 1.52249, "cpu": 0.97299, "rss_KiB": 608632}
+{"node": "ForestNode_9_0_0_0_0_3", "wall": 1.52918, "cpu": 1.24298, "rss_KiB": 618192}
+{"node": "ForestNode_9_0_0_0_0", "wall": 2.44717, "cpu": 1.09269, "rss_KiB": 620012}
+{"node": "Forest", "wall": 2.70885, "cpu": 1.18839, "rss_KiB": 618536}
+Forest.checked : part Replay.odd Replay.even 9 [0, 0, 0] = true
+'Forest.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+Elapsed seconds 48.098

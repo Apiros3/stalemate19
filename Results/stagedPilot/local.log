@@ -1,0 +1,13 @@
+{"name": "Block17L00000", "level": 0, "wall": 5.07498, "cpu": 2.73282, "rss_KiB": 597616}
+{"name": "Block18L00000", "level": 0, "wall": 5.09863, "cpu": 3.1221, "rss_KiB": 594996}
+{"name": "Block18L00001", "level": 0, "wall": 5.20004, "cpu": 4.17249, "rss_KiB": 597060}
+{"name": "Branch18B00000", "level": 1, "wall": 0.56529, "cpu": 0.44574, "rss_KiB": 581540}
+{"name": "Replay", "level": 2, "wall": 3.53125, "cpu": 2.37706, "rss_KiB": 630140}
+{"tasks": 5, "wall": 19.49, "cpu": 12.85, "peak_worker_KiB": 630140}
+Block17L00000.count : Block17L00000.rows.length = 46
+Branch18B00000.count : Branch18B00000.rows.length = 128
+'Replay.oddAudit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Replay.evenAudit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Replay.finish' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Replay.combined' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+

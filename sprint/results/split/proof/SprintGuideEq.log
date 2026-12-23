@@ -1,0 +1,1 @@
+'Chess.Generator.Scan.Rapid.Sprint.leap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

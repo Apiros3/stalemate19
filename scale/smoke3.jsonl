@@ -1,0 +1,13 @@
+{"trial": "leaf", "mode": null, "window": null, "label": "grid", "rows": null, "calls": null, "repeat": 0, "wall": 0.1114, "cpu": 0.10907, "rss_KiB": 18952}
+{"trial": "leaf", "mode": "prices", "window": 17, "label": "controls17", "rows": 2, "calls": 3, "repeat": 0, "wall": 0.16955, "cpu": 0.16735, "rss_KiB": 20656, "check_s": 0.036526}
+{"trial": "leaf", "mode": "bitboard", "window": 17, "label": "controls17", "rows": 2, "calls": 3, "repeat": 0, "wall": 0.23764, "cpu": 0.22915, "rss_KiB": 20808, "check_s": 0.031724}
+{"trial": "leaf", "mode": "reference", "window": 17, "label": "controls17", "rows": 2, "calls": 3, "repeat": 0, "wall": 0.2334, "cpu": 0.23261, "rss_KiB": 20520, "check_s": 0.061091}
+{"trial": "leaf", "mode": "prices", "window": 18, "label": "controls18", "rows": 2, "calls": 4, "repeat": 0, "wall": 0.16239, "cpu": 0.15555, "rss_KiB": 20764, "check_s": 0.0191}
+{"trial": "leaf", "mode": "bitboard", "window": 18, "label": "controls18", "rows": 2, "calls": 4, "repeat": 0, "wall": 0.22388, "cpu": 0.21443, "rss_KiB": 20800, "check_s": 0.019184}
+{"trial": "leaf", "mode": "reference", "window": 18, "label": "controls18", "rows": 2, "calls": 4, "repeat": 0, "wall": 0.20834, "cpu": 0.207, "rss_KiB": 20876, "check_s": 0.020309}
+{"rejected": "bad_length"}
+{"rejected": "bad_row"}
+{"rejected": "bad_window"}
+{"rejected": "empty"}
+{"rejected": "bad_number"}
+{"rejected": "bad_king"}

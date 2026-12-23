@@ -1,0 +1,3 @@
+'Chess.Generator.Scan.Rapid.sprintSearch_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Rapid.sprintWalk_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Rapid.sprintAll_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+name: Check release data
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sha256sum --quiet -c SHA256SUMS
+      - run: bash -n sprint/run_rush.sh
+      - run: bash sprint/run_rush.sh report

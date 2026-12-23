@@ -1,0 +1,613 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+[1/257] Chess.lean 1.76s
+[2/257] Geometry.lean 2.74s
+[3/257] Guard.lean 0.48s
+[4/257] PawnPath.lean 8.38s
+[5/257] MaskStep.lean 10.07s
+'Chess.Cpp.Survivor.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+[6/257] Officers.lean 12.58s
+[7/257] Pins.lean 4.03s
+[8/257] Loyd.lean 31.70s
+true
+'Chess.upper' does not depend on any axioms
+[9/257] Horizontal.lean 1.48s
+[10/257] Capture.lean 9.97s
+[11/257] AnyFile.lean 0.63s
+[12/257] Loss.lean 1.70s
+[13/257] Royals.lean 1.46s
+[14/257] Tight.lean 1.50s
+[15/257] GuardStep.lean 2.68s
+[16/257] Clean.lean 1.42s
+[17/257] GuardOpening.lean 44.59s
+[18/257] Opening.lean 54.99s
+[19/257] Lower.lean 1.83s
+'Chess.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+[20/257] Search.lean 1.75s
+'Chess.hasMove_iff' depends on axioms: [propext, Quot.sound]
+'Chess.exact_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+[21/257] MirrorDef.lean 0.42s
+[22/257] RouteDefs.lean 0.76s
+[23/257] Spares.lean 1.92s
+[24/257] Padding.lean 2.56s
+'Chess.exact_loop' depends on axioms: [propext, Quot.sound]
+'Chess.four_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+[25/257] RouteCount.lean 2.68s
+'Chess.Route.exact_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Route.all_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Route.loyd_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+[26/257] Nine.lean 3.86s
+'Chess.lower_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+[27/257] RoutePawn.lean 1.65s
+'Chess.Route.pawnSites_start' depends on axioms: [propext]
+'Chess.Route.pawn_no_promotion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Route.pawnSites_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+[28/257] Barrier.lean 3.80s
+[29/257] Mirror.lean 9.36s
+'Chess.mirror_play' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.mirror_stale' depends on axioms: [propext, Classical.choice, Quot.sound]
+[30/257] Gate.lean 1.81s
+[31/257] Route.lean 5.26s
+Chess.Route.needs_nineteen {ms : List Move} {q : Pos} (run : play start ms = some q)
+  (cover : ∀ (t : Sq), t ∈ targets → t ∈ visits white ms) (lock : Locked q)
+  (atE6 : q.board (4, 5) = some (white, queen)) : 19 ≤ ms.length
+'Chess.Route.restricted_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+[32/257] KingHorizontal.lean 1.06s
+'Chess.king_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+[33/257] MirrorStart.lean 2.77s
+'Chess.normalized_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+[34/257] Targets.lean 2.52s
+[35/257] Ledger.lean 3.06s
+[36/257] Delta.lean 3.92s
+[37/257] Groups.lean 1.23s
+[38/257] GroupCount.lean 2.22s
+'Chess.Groups.Accounting.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Groups.Accounting.dst' depends on axioms: [propext, Classical.choice, Quot.sound]
+[39/257] Wings.lean 12.05s
+'Chess.Wings.wings_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[40/257] GroupGeometry.lean 8.25s
+'Chess.Groups.groups_apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Groups.finished' depends on axioms: [propext, Classical.choice, Quot.sound]
+[41/257] EndpointPawn.lean 7.55s
+'Chess.Endpoint.Terminal.push_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Endpoint.Terminal.capture_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+[42/257] JourneyPawn.lean 3.37s
+'Chess.Ledger.journey_pawn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Ledger.journey_pawn_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Ledger.journey_pawn_travel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Ledger.journey_promotion' depends on axioms: [propext, Classical.choice, Quot.sound]
+[43/257] JourneyOfficer.lean 4.93s
+'Chess.Ledger.officer_journey' depends on axioms: [propext, Quot.sound]
+'Chess.Ledger.officer_price' depends on axioms: [propext, Quot.sound]
+[44/257] JourneyLoops.lean 4.19s
+'Chess.Ledger.promotion_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Ledger.FileScan.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Ledger.FileScan.pawn_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Ledger.FileScan.promotion_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+[45/257] CastleLedger.lean 3.15s
+'Chess.Ledger.Trace.from_start' depends on axioms: [propext, Quot.sound]
+'Chess.Ledger.Trace.pre_castle' depends on axioms: [propext, Quot.sound]
+'Chess.Ledger.Shared.price' depends on axioms: [propext, Quot.sound]
+[46/257] OpeningCost.lean 25.63s
+'Chess.dark_first' depends on axioms: [propext, Quot.sound]
+'Chess.light_reply' depends on axioms: [propext, Quot.sound]
+[47/257] LongDetour.lean 1.39s
+'Chess.Ledger.Trace.from_start_detour' depends on axioms: [propext, Quot.sound]
+[48/257] MovePrice.lean 0.94s
+[49/257] Limits.lean 1.66s
+[50/257] OfficerDistance.lean 5.76s
+'Chess.Ledger.officerDistance_admissible' depends on axioms: [propext, Quot.sound]
+'Chess.Ledger.Shared.travel_bound' depends on axioms: [propext, Quot.sound]
+[51/257] LeftWing.lean 8.40s
+'Chess.Wings.wings_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+[52/257] History.lean 6.83s
+'Chess.Ledger.normalized' depends on axioms: [propext, Quot.sound]
+[53/257] OtherRanks.lean 3.55s
+[54/257] RookDetour.lean 4.42s
+'Chess.Ledger.Trace.from_start_detours' depends on axioms: [propext, Classical.choice, Quot.sound]
+[55/257] FlipOpening.lean 62.42s
+'Chess.flip_open' depends on axioms: [propext, Quot.sound]
+[56/257] Ten.lean 1.81s
+Chess.verified_bounds : possibleAt 19 ∧ ∀ (n : Nat), possibleAt n → 10 ≤ n
+Chess.four_lengths : LeastStalemate 19 ↔ lastFour = true
+'Chess.no_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.verified_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+[57/257] Window.lean 0.48s
+Chess.window_normalized :
+  LeastStalemate 19 ↔ ¬whiteStuck darkStart 15 ∧ ¬whiteStuck start 16 ∧ ¬whiteStuck darkStart 17 ∧ ¬whiteStuck start 18
+'Chess.window_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+[58/257] Screen.lean 20.37s
+'Chess.Endpoint.Terminal.screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+[59/257] KingCoverage.lean 1.34s
+'Chess.Endpoint.Terminal.king_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Endpoint.Terminal.king_defender' depends on axioms: [propext, Classical.choice, Quot.sound]
+[60/257] EndpointMasks.lean 1.70s
+'Chess.Endpoint.obligations' depends on axioms: [propext, Classical.choice, Quot.sound]
+[61/257] MobCoverage.lean 0.93s
+'Chess.Endpoint.Terminal.mob_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Endpoint.Terminal.mob_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+[62/257] Costs.lean 1.23s
+[63/257] Tally.lean 1.08s
+Chess.Ledger.costAt {q : Pos} (m : Placement q) (l : Labels) (cs : Option Bool) (d : Table) (s : Sq) : Int
+Chess.Ledger.offerAt {q : Pos} (m : Placement q) (l : Labels) (s : Sq) : Int
+Chess.Ledger.Compatible {q : Pos} (m : Placement q) (l : Labels) (cs : Option Bool) : Prop
+Chess.Ledger.Cheap {q : Pos} (m : Placement q) (roof : Nat) (l : Labels) : Prop
+[64/257] Charges.lean 1.44s
+'Chess.Ledger.spent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Ledger.offered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[65/257] FreeBound.lean 1.50s
+'Chess.Branch.free_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[66/257] DetourCost.lean 2.00s
+'Chess.Ledger.detour_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[67/257] BranchState.lean 2.05s
+'Chess.Branch.Faithful.put' depends on axioms: [propext, Classical.choice, Quot.sound]
+[68/257] InitialIdentities.lean 3.84s
+'Chess.Ledger.royal_origin' depends on axioms: [propext, Quot.sound]
+'Chess.Ledger.seed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Ledger.seed_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+[69/257] InitialNode.lean 1.60s
+'Chess.Branch.seed_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+[70/257] BranchRule.lean 2.27s
+'Chess.Branch.Faithful.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Branch.Faithful.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+[71/257] BranchPath.lean 0.80s
+'Chess.Branch.Faithful.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+[72/257] DefenderPrice.lean 6.64s
+'Chess.Ledger.defenders_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+[73/257] Guards.lean 3.11s
+'Chess.Branch.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+[74/257] Defence.lean 2.80s
+'Chess.Ledger.Defence.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+[75/257] Pruning.lean 1.21s
+'Chess.Branch.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+[76/257] Projection.lean 1.87s
+Chess.Branch.project {p q : Pos} {ms : List Move} {W B : Nat} (init : p = start ∨ p = darkStart) (len : 2 ≤ ms.length)
+  (w : ms.length / 2 ≤ W) (b : (ms.length + 1) / 2 ≤ B) (run : play p ms = some q) (turn : q.turn = white)
+  (stuck : stale q = true) : ∃ l cs, EndpointCase W B q l cs
+Chess.Branch.covers {n W B : Nat} (stalemate : possibleAt n) (w : n / 2 ≤ W) (b : (n + 1) / 2 ≤ B) : Survivor W B
+'Chess.Branch.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Branch.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Branch.positive_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+[77/257] Witness.lean 3.13s
+'Chess.Branch.Control.numbers' does not depend on any axioms
+Chess.Branch.Control.false_positive {W : Nat} (enough : 8 ≤ W) : ∃ cs, EndpointCase W 9 board (logAt 5) cs
+'Chess.Branch.Control.both_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+[78/257] Reconstruct.lean 1.29s
+Chess.Reconstruct.suffices_for_nineteen {odd even : List Row} (a : Covers odd 8 9) (b : Covers even 9 9)
+  (done : replayed odd even = true) : LeastStalemate 19
+'Chess.Reconstruct.scan_sound' depends on axioms: [propext, Quot.sound]
+'Chess.Reconstruct.scan_complete' depends on axioms: [propext, Quot.sound]
+'Chess.Reconstruct.suffices_for_nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+[79/257] Signatures.lean 2.19s
+Chess.Reconstruct.sufficient {odd even : List (List Int)} (a : accounts odd 8 9) (b : accounts even 9 9)
+  (done : replayed (List.map fromFields odd) (List.map fromFields even) = true) : LeastStalemate 19
+'Chess.Reconstruct.actual_key' does not depend on any axioms
+'Chess.Reconstruct.needed_in_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Reconstruct.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+[80/257] BlackMoves.lean 1.50s
+'Chess.Routes.price' depends on axioms: [propext, Quot.sound]
+[81/257] Partition.lean 1.89s
+Chess.Reconstruct.file_criterion (odd even : List (List Int)) :
+  LeastStalemate 19 ↔
+    (InFile odd darkStart 15 ∧ InFile even start 16 ∧ InFile odd darkStart 17 ∧ InFile even start 18) ∧
+      replayed (List.map fromFields odd) (List.map fromFields even) = true
+'Chess.Reconstruct.minimum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Reconstruct.file_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+[82/257] CppTravel.lean 2.28s
+[83/257] CppGuard.lean 0.59s
+[84/257] Lane.lean 1.67s
+'Chess.Batch.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+[85/257] KeyFacts.lean 4.80s
+'Chess.Keys.spend_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Keys.loss_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+[86/257] CppModel.lean 1.85s
+[87/257] CppPlan.lean 1.10s
+'Chess.Cpp.plans_of_trace' does not depend on any axioms
+'Chess.Cpp.Plans.permitted' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.findWhite_iff' depends on axioms: [propext, Quot.sound]
+[88/257] CppSetup.lean 0.78s
+[89/257] CppTarget.lean 0.58s
+[90/257] Compare.lean 0.89s
+[91/257] CppPromotion.lean 2.53s
+[92/257] FastChildren.lean 2.90s
+'Chess.Cpp.Fused.evaluate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+[93/257] CppAlternatives.lean 1.02s
+'Chess.Cpp.signature_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+[94/257] GroupTrace.lean 0.92s
+[95/257] CppCapture.lean 3.61s
+[96/257] CppBank.lean 2.01s
+[97/257] IndexedDFS.lean 6.73s
+'Chess.Cpp.Indexed.evaluate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+[98/257] CppKnight.lean 16.47s
+'Chess.Cpp.hop_triangle' depends on axioms: [propext, Quot.sound]
+[99/257] CppDepth.lean 4.52s
+[100/257] KeyFronts.lean 1.97s
+'Chess.Keys.king_eq' depends on axioms: [propext, Quot.sound]
+'Chess.Keys.front_enemy' depends on axioms: [propext, Classical.choice, Quot.sound]
+[101/257] CppSlack.lean 6.77s
+[102/257] KeyStrong.lean 2.67s
+'Chess.Keys.strongFront_enemy' depends on axioms: [propext, Classical.choice, Quot.sound]
+[103/257] DropLedger.lean 5.76s
+'Chess.Generator.capture_price' depends on axioms: [propext, Quot.sound]
+[104/257] BlackOpening.lean 27.46s
+'Chess.Routes.opening_price' depends on axioms: [propext, Quot.sound]
+[105/257] KeyFull.lean 4.52s
+'Chess.Keys.fullFront_enemy' depends on axioms: [propext, Classical.choice, Quot.sound]
+[106/257] Lost.lean 1.49s
+'Chess.Routes.fee_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[107/257] DropTravel.lean 3.56s
+'Chess.Generator.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[108/257] KeyTasks.lean 3.74s
+'Chess.Keys.demand_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[109/257] GroupArrival.lean 1.47s
+'Chess.Groups.covered_groups' depends on axioms: [propext, Quot.sound]
+'Chess.Groups.covered_blocks' depends on axioms: [propext, Quot.sound]
+[110/257] DropTotal.lean 1.89s
+'Chess.Generator.with_blockers' depends on axioms: [propext, Classical.choice, Quot.sound]
+[111/257] Credit.lean 3.77s
+'Chess.Routes.black_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+[112/257] GroupLoss.lean 2.30s
+'Chess.Groups.once' depends on axioms: [propext, Quot.sound]
+'Chess.Groups.taken_missing' depends on axioms: [propext, Quot.sound]
+[113/257] Amortized.lean 3.42s
+'Chess.Routes.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+[114/257] GeneratorOpts.lean 7.07s
+'Chess.Generator.option_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+[115/257] KeyPins.lean 10.23s
+'Chess.Keys.Full.demand_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[116/257] GenBudget.lean 5.92s
+'Chess.Generator.zero_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+[117/257] Enumerate.lean 3.39s
+'Chess.Generator.go_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+[118/257] MemoDFS.lean 6.96s
+[119/257] CandidateCoverage.lean 4.37s
+Chess.Generator.exhaustive :
+  InFile (candidates 8) darkStart 15 ∧
+    InFile (candidates 9) start 16 ∧ InFile (candidates 8) darkStart 17 ∧ InFile (candidates 9) start 18
+'Chess.Generator.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+[120/257] MemoSound.lean 3.86s
+'Chess.Cpp.MemoDFS.dfs_correct' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.MemoDFS.cached_correct' depends on axioms: [propext, Quot.sound]
+[121/257] Masks.lean 18.96s
+'Chess.Batch.covered' depends on axioms: [propext, Quot.sound]
+[122/257] MemoLabels.lean 2.23s
+[123/257] BatchMoves.lean 1.61s
+'Chess.Batch.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[124/257] MemoEquiv.lean 2.49s
+'Chess.Cpp.MemoDFS.Equivalent.answer' depends on axioms: [propext, Quot.sound]
+[125/257] PawnSlots.lean 8.22s
+'Chess.Generator.Pawnset.slot_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+[126/257] PawnWalls.lean 3.70s
+'Chess.Routes.heldTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Routes.bypassed' depends on axioms: [propext, Classical.choice, Quot.sound]
+[127/257] MemoEntry.lean 4.65s
+[128/257] PawnCalls.lean 4.10s
+'Chess.Generator.Pawnset.carries' depends on axioms: [propext, Classical.choice, Quot.sound]
+[129/257] PointBarrier.lean 4.86s
+'Chess.Routes.pair_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Routes.pair_opening' depends on axioms: [propext, Quot.sound]
+[130/257] MemoKey.lean 1.91s
+'Chess.Cpp.MemoDFS.cached_root' depends on axioms: [propext, Quot.sound]
+[131/257] KingCalls.lean 2.52s
+Chess.Generator.Pawnset.complete {p q : Pos} {l : Labels} {ms : List Move} (tr : Trace 5 p birth ms q l)
+  (first : p = start ∨ p = darkStart) (len : 2 ≤ ms.length) (limit : ms.length ≤ 18) (run : play p ms = some q)
+  (turn : q.turn = white) (st : stale q = true) :
+  ∃ sh, sh ∈ batches ∧ ∃ cs, Shared cs q l ∧ (project q l, cs, q.royal white) ∈ kings sh
+'Chess.Generator.Pawnset.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+[132/257] MemoLimit.lean 3.38s
+'Chess.Cpp.MemoDFS.earlyList_cut' depends on axioms: [propext, Quot.sound]
+[133/257] Exclusion.lean 4.09s
+'Chess.Routes.pair_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+[134/257] MemoRun.lean 1.08s
+'Chess.Cpp.MemoDFS.cpp_restart' depends on axioms: [propext, Quot.sound]
+[135/257] OfficerMask.lean 5.82s
+'Chess.Generator.Pawnset.first_cut' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Pawnset.officer_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+[136/257] IndexedMemo.lean 3.97s
+'Chess.Cpp.Indexed.restart_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.Indexed.decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+[137/257] MemoVictim.lean 2.18s
+'Chess.Cpp.MemoDFS.Recorded.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+[138/257] Trial0.lean 1.02s
+'Chess.Cpp.Trials.rejected0' depends on axioms: [propext]
+[139/257] Shadows.lean 14.23s
+'Chess.Batch.not_in_shadow' depends on axioms: [propext, Quot.sound]
+[140/257] Trial15.lean 0.75s
+'Chess.Cpp.Trials.rejected15' depends on axioms: [propext]
+[141/257] Trial1.lean 9.72s
+'Chess.Cpp.Trials.rejected1' depends on axioms: [propext]
+[142/257] CppDistance.lean 71.45s
+'Chess.Cpp.all_hops' does not depend on any axioms
+'Chess.Cpp.officer_triangle' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.pawn_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+[143/257] MemoFlags.lean 13.33s
+[144/257] CppCost.lean 1.02s
+'Chess.Cpp.cost_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+[145/257] GroupDistance.lean 1.62s
+[146/257] CppLive.lean 1.32s
+'Chess.Cpp.Plans.alive' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.Alive.victim_ok' depends on axioms: [propext, Quot.sound]
+[147/257] CppStable.lean 1.22s
+'Chess.Cpp.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+[148/257] GroupPayment.lean 1.61s
+'Chess.Groups.access' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Groups.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+[149/257] CppEquation.lean 1.38s
+'Chess.Cpp.travel_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+[150/257] MemoWire.lean 1.42s
+'Chess.Cpp.MemoDFS.wire_fits' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.MemoDFS.packed_key_equal' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.MemoDFS.packed_answer' depends on axioms: [propext, Quot.sound]
+[151/257] CppNeed.lean 1.49s
+'Chess.Cpp.Plans.need_spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.Plans.need_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+[152/257] MemoPacked.lean 1.82s
+'Chess.Cpp.MemoDFS.cached_packed_root' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.MemoDFS.packet_on_visit' depends on axioms: [propext, Quot.sound]
+[153/257] CppVictims.lean 0.78s
+[154/257] Trial16.lean 10.93s
+'Chess.Cpp.Trials.rejected16' depends on axioms: [propext]
+[155/257] CppSafe.lean 1.35s
+'Chess.Cpp.Plans.advance' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.Plans.guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+[156/257] CppRelax.lean 1.10s
+[157/257] CppOfferEvent.lean 1.83s
+'Chess.Cpp.capture_offer' depends on axioms: [propext, Classical.choice, Quot.sound]
+[158/257] GroupSound.lean 2.99s
+'Chess.Groups.can_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Groups.mask_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[159/257] CppPrices.lean 2.65s
+[160/257] CppWalls.lean 0.35s
+[161/257] GroupFunding.lean 1.05s
+'Chess.Cpp.group_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.group_funding' depends on axioms: [propext, Classical.choice, Quot.sound]
+[162/257] CppOffer.lean 2.19s
+'Chess.Cpp.Plans.offer_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.offer_funded' depends on axioms: [propext, Classical.choice, Quot.sound]
+[163/257] GroupCombine.lean 0.55s
+'Chess.Cpp.Priced.combine' depends on axioms: [propext]
+'Chess.Cpp.Priced.of_sums' depends on axioms: [propext]
+[164/257] Trial17.lean 15.98s
+'Chess.Cpp.Trials.rejected17' depends on axioms: [propext]
+[165/257] CppCorrect.lean 4.33s
+'Chess.Cpp.solve_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.run17_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.run18_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+[166/257] WallBarrier.lean 5.04s
+'Chess.Routes.wall_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Routes.wall_opening' depends on axioms: [propext, Quot.sound]
+[167/257] CppFixed.lean 1.83s
+'Chess.Cpp.walls_of_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+[168/257] HigherWall.lean 1.20s
+'Chess.Routes.higher_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Routes.higher_lower' depends on axioms: [propext, Quot.sound]
+[169/257] CppPriceCheck.lean 2.50s
+'Chess.Cpp.fromAudit' depends on axioms: [propext, Quot.sound]
+[170/257] WallKeys.lean 1.29s
+'Chess.Routes.heldKey' depends on axioms: [propext, Classical.choice, Quot.sound]
+[171/257] Walls.lean 1.23s
+'Chess.Routes.rejectEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+[172/257] Prices.lean 1.04s
+'Chess.Routes.price_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+[173/257] HigherReject.lean 1.48s
+'Chess.Routes.rejectHigher' depends on axioms: [propext, Classical.choice, Quot.sound]
+[174/257] FullPrice.lean 0.72s
+'Chess.Routes.full_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+[175/257] Masked.lean 1.08s
+'Chess.Batch.gridRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+[176/257] TableProof.lean 0.70s
+'Chess.Routes.table_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+[177/257] Reduction.lean 0.66s
+'Chess.Routes.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+[178/257] MissingCases.lean 0.56s
+Chess.Generator.remaining {certs : List Index} (proof : Proved certs) (savedOdd savedEven : List (List Int)) :
+  LeastStalemate 19 ↔
+    pass certs savedOdd savedEven = true ∧
+      pass certs (outside (candidates 8) savedOdd) (outside (candidates 9) savedEven) = true
+'Chess.Generator.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+[179/257] DeathPaths.lean 15.22s
+[180/257] EndSubsets.lean 0.93s
+'Chess.Generator.Endpos.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Endpos.from_board' depends on axioms: [propext, Classical.choice, Quot.sound]
+[181/257] DeathTracks.lean 1.10s
+'Chess.Cpp.Deaths.Tracks.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.Deaths.Limit.step' depends on axioms: [propext, Quot.sound]
+[182/257] DeathEdge.lean 0.77s
+[183/257] DeathCorridor.lean 0.46s
+'Chess.Cpp.Deaths.corridor' depends on axioms: [propext, Classical.choice, Quot.sound]
+[184/257] DeathFrozen.lean 0.91s
+'Chess.Cpp.Deaths.initial_screens' depends on axioms: [propext, Classical.choice, Quot.sound]
+[185/257] Pricing.lean 3.27s
+[186/257] DeathPayments.lean 1.09s
+'Chess.Cpp.Deaths.local_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+[187/257] DeathBudget.lean 1.10s
+'Chess.Cpp.Deaths.survivor_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.Deaths.priced_corridor' depends on axioms: [propext, Classical.choice, Quot.sound]
+[188/257] Coarse.lean 2.32s
+'Chess.Generator.Cpp.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+[189/257] Trial2.lean 21.94s
+'Chess.Cpp.Trials.rejected2' depends on axioms: [propext]
+[190/257] GuardsCpp.lean 1.60s
+'Chess.Generator.Cpp.Matches.passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+[191/257] PiecesCpp.lean 1.06s
+'Chess.Generator.Cpp.Matches.put' depends on axioms: [propext, Classical.choice, Quot.sound]
+[192/257] PeelRules.lean 4.22s
+[193/257] DescentCpp.lean 1.52s
+'Chess.Generator.Cpp.Matches.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+[194/257] PeelMoves.lean 1.27s
+'Chess.Cpp.Deaths.rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+[195/257] PeelProgress.lean 1.04s
+'Chess.Cpp.Deaths.progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.Deaths.after_castle' depends on axioms: [propext, Classical.choice, Quot.sound]
+[196/257] EndOfficers.lean 2.20s
+'Chess.Generator.Cpp.Ready.officers' depends on axioms: [propext, Classical.choice, Quot.sound]
+[197/257] PeelAllowance.lean 1.53s
+'Chess.Cpp.Deaths.priced_with_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.Deaths.legal_allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.Deaths.spare_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[198/257] EndCpp.lean 1.31s
+'Chess.Generator.Cpp.Ready.endpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+[199/257] PeelHome.lean 1.32s
+'Chess.Cpp.Deaths.moving_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.Deaths.chosen_home' depends on axioms: [propext, Classical.choice, Quot.sound]
+[200/257] PeelPass.lean 0.67s
+'Chess.Cpp.Deaths.minimum_used' depends on axioms: [propext, Classical.choice, Quot.sound]
+[201/257] PeelRun.lean 1.16s
+'Chess.Cpp.Deaths.trySet_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+[202/257] PeelUsed.lean 1.24s
+'Chess.Cpp.Deaths.minimum_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+[203/257] ReturnBudget.lean 1.67s
+'Chess.Cpp.Deaths.accepted_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+[204/257] GiftsCpp.lean 6.05s
+'Chess.Generator.Cpp.Ready.drops_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+[205/257] StageCpp.lean 1.59s
+'Chess.Generator.Cpp.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+[206/257] RootCpp.lean 1.12s
+'Chess.Generator.Cpp.stageOcc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.chargesAtRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+[207/257] StartMasks.lean 1.06s
+'Chess.Generator.Cpp.startMatches' depends on axioms: [propext, Classical.choice, Quot.sound]
+[208/257] PromoCpp.lean 4.60s
+'Chess.Generator.Cpp.Real.promo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.remainingTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+[209/257] KingGuards.lean 3.09s
+'Chess.Generator.Cpp.earlyCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+[210/257] KingEntry.lean 1.49s
+'Chess.Generator.Cpp.makeEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+[211/257] TiesCpp.lean 0.93s
+'Chess.Generator.Cpp.Real.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.Real.pawnsAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.activeBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+[212/257] WhiteCpp.lean 0.72s
+'Chess.Generator.Cpp.initialShare' depends on axioms: [propext, Quot.sound]
+'Chess.Generator.Cpp.Ready.white' depends on axioms: [propext, Classical.choice, Quot.sound]
+[213/257] ThroughPlans.lean 2.27s
+'Chess.Generator.Cpp.throughPlansTagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.throughPlans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.ThroughPlans.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+[214/257] CppLayout.lean 1.22s
+'Chess.Cpp.fits_setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+[215/257] CppRows.lean 3.03s
+'Chess.Cpp.printed_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.through_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+[216/257] PinBudget.lean 4.72s
+'Chess.Generator.Cpp.PinCost.clean' depends on axioms: [propext, Quot.sound]
+[217/257] PinPrices.lean 4.20s
+'Chess.Generator.Cpp.pin_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+[218/257] PinSum.lean 3.97s
+'Chess.Generator.Cpp.ThroughPlans.funded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.ThroughPlans.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+[219/257] PlanGuards.lean 2.92s
+'Chess.Generator.Cpp.ThroughPlans.beforeSurvives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.ThroughPlans.numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.ThroughPlans.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+[220/257] CppStages.lean 0.69s
+'Chess.Cpp.before_filters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.trySet_of_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+[221/257] CoverGeometry.lean 11.94s
+'Chess.Generator.Cpp.Cover.Valid.sharedOnce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.Cover.Valid.raysApart' depends on axioms: [propext, Classical.choice, Quot.sound]
+[222/257] CoverChoice.lean 3.09s
+'Chess.Generator.Cpp.Cover.Valid.option' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.Cover.Valid.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+[223/257] CoverSolve.lean 1.70s
+'Chess.Generator.Cpp.Cover.fromPlans' depends on axioms: [propext, Classical.choice, Quot.sound]
+[224/257] CoverPrune.lean 0.66s
+'Chess.Generator.Cpp.Cover.cheapExtra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.Cover.Need.pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Cpp.Cover.pruneDominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+[225/257] CoverFast.lean 0.93s
+'Chess.Generator.Cpp.Cover.Search.optimized' depends on axioms: [propext, Classical.choice, Quot.sound]
+[226/257] CoverExtra.lean 0.82s
+'Chess.Generator.Cpp.Cover.fundedLayout' depends on axioms: [propext, Classical.choice, Quot.sound]
+[227/257] CoverTable.lean 0.98s
+'Chess.Generator.Cpp.Cover.fromPlansFast' depends on axioms: [propext, Classical.choice, Quot.sound]
+[228/257] CppCriterion.lean 2.20s
+'Chess.Cpp.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.minimum_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+[229/257] CppCheckedData.lean 0.97s
+'Chess.Cpp.Supplied.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+[230/257] CheckPrices.lean 0.60s
+[231/257] SurvivorLoop.lean 1.86s
+'Chess.Cpp.Survivor.returned' depends on axioms: [propext, Classical.choice, Quot.sound]
+[232/257] SurvivorUsed.lean 1.42s
+'Chess.Cpp.Survivor.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+[233/257] EmitRow.lean 1.69s
+'Chess.Cpp.Survivor.produces' depends on axioms: [propext, Classical.choice, Quot.sound]
+[234/257] SearchChain.lean 2.39s
+'Chess.Cpp.Survivor.search_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.Survivor.minimum_of_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+[235/257] SurvivorPaths.lean 2.54s
+'Chess.Cpp.Survivor.candidate_of_play' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.Survivor.minimum_of_archives' depends on axioms: [propext, Classical.choice, Quot.sound]
+[236/257] DeathGrid.lean 1.45s
+'Chess.Cpp.Victim.pawn_unblocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+[237/257] FilterPeople.lean 1.55s
+'Chess.Post.Persons.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Post.Persons.genuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+[238/257] DeathColumns.lean 0.82s
+'Chess.Cpp.Victim.Lower.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[239/257] FilterGroups.lean 0.79s
+'Chess.Post.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+[240/257] FilterOrder.lean 1.27s
+'Chess.Post.Route.compiled' depends on axioms: [propext, Classical.choice, Quot.sound]
+[241/257] DeathSweep.lean 1.35s
+'Chess.Cpp.Victim.prices_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+[242/257] FilterRoute.lean 1.69s
+'Chess.Post.Back.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+[243/257] DeathResult.lean 2.32s
+'Chess.Cpp.Victim.result_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+[244/257] FilterPass.lean 1.47s
+'Chess.Post.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+[245/257] DeathLower.lean 2.13s
+'Chess.Cpp.Victim.result_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+[246/257] DeathWall.lean 2.68s
+'Chess.Cpp.Victim.corridor_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+[247/257] FilterHome.lean 2.23s
+'Chess.Post.home_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+[248/257] DeathView.lean 1.33s
+'Chess.Cpp.Victim.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.Victim.Same.search' depends on axioms: [propext, Quot.sound]
+[249/257] DeathMetric.lean 2.59s
+'Chess.Cpp.Victim.balance_trace' depends on axioms: [propext, Quot.sound]
+[250/257] DeathViewScan.lean 1.18s
+'Chess.Cpp.Victim.Agree.trySet_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+[251/257] DeathWeighted.lean 2.27s
+'Chess.Cpp.Victim.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+[252/257] FilterLedger.lean 2.06s
+'Chess.Post.total_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+[253/257] FilterBound.lean 1.75s
+'Chess.Post.budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[254/257] OpeningFirst.lean 21.23s
+'Chess.Cpp.Victim.first_action' depends on axioms: [propext, Quot.sound]
+[255/257] DeathOpener.lean 3.22s
+'Chess.Cpp.Victim.reserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Cpp.Victim.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+[256/257] FilterCredit.lean 1.89s
+'Chess.Post.capture_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+[257/257] FilterZero.lean 1.09s
+'Chess.Post.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 257 Lean modules checked in 403.0 seconds
+Checking PriceCompact.lean
+'Chess.Cpp.PriceExample.walls' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.PriceExample.funding' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.PriceExample.focus' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.rook0' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.rook1' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.knight0' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.knight1' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.bishop0' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.bishop1' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.queen0' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.queen1' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.king0' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.king1' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.pawn0' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.pawn1' depends on axioms: [propext]
+'Chess.Cpp.PriceExample.certifiedPrices' depends on axioms: [propext, Quot.sound]
+Checking PriceNegative.lean
+'Chess.Cpp.NegativePrice.walls' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.NegativePrice.funding' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.NegativePrice.focus' depends on axioms: [propext]
+'Chess.Cpp.NegativePrice.certifiedPrices' depends on axioms: [propext, Quot.sound]
+'Chess.Cpp.NegativePrice.rejected' depends on axioms: [propext]

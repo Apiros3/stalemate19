@@ -1,0 +1,24 @@
+Leaves 6 joins 2
+Leaves 6 joins 2
+{"node": "ForestLeaf_9_0_0_0_0_3R0C9", "wall": 2.42861, "cpu": 1.10602, "rss_KiB": 606044}
+{"node": "ForestLeaf_9_0_0_0_0_3_9R9C9", "wall": 2.54911, "cpu": 1.09563, "rss_KiB": 606036}
+{"node": "ForestLeaf_9_0_0_0_0_3R19C9", "wall": 2.94665, "cpu": 1.97579, "rss_KiB": 604288}
+Elapsed seconds 7.944
+Leaves 6 joins 2
+{"node": "ForestLeaf_9_0_0_0_0_3_9R0C9", "wall": 1.27687, "cpu": 1.00733, "rss_KiB": 606212}
+{"node": "ForestLeaf_9_0_0_0_0_3R10C9", "wall": 1.61022, "cpu": 0.94127, "rss_KiB": 604000}
+{"node": "ForestLeaf_9_0_0_0_0_3R28C1", "wall": 1.95167, "cpu": 0.89924, "rss_KiB": 603996}
+Elapsed seconds 4.878
+Leaves 6 joins 2
+{"node": "ForestLeaf_9_0_0_0_0_3R0C9", "resumed": true}
+{"node": "ForestLeaf_9_0_0_0_0_3_9R0C9", "resumed": true}
+{"node": "ForestLeaf_9_0_0_0_0_3_9R9C9", "resumed": true}
+{"node": "ForestLeaf_9_0_0_0_0_3R10C9", "resumed": true}
+{"node": "ForestLeaf_9_0_0_0_0_3R19C9", "resumed": true}
+{"node": "ForestLeaf_9_0_0_0_0_3R28C1", "resumed": true}
+{"node": "ForestNode_9_0_0_0_0_3_9", "wall": 2.09014, "cpu": 0.93475, "rss_KiB": 609380}
+{"node": "Forest", "wall": 1.53554, "cpu": 1.01323, "rss_KiB": 620632}
+Forest.checked : part [] [] 9 [0, 0, 0, 0, 3] = true
+'Forest.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+Elapsed seconds 3.655

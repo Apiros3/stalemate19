@@ -1,0 +1,28 @@
+Checking BitMemo.lean
+'BitSearch.Memo.same_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Memo.Same.digits' depends on axioms: [propext, Quot.sound]
+'BitSearch.Memo.Stored.history' depends on axioms: [propext, Quot.sound]
+'BitSearch.Memo.Stored.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BitMemoSound.lean
+'BitSearch.Memo.Same.key' depends on axioms: [propext, Quot.sound]
+'BitSearch.Memo.Same.answer' depends on axioms: [propext, Quot.sound]
+'BitSearch.Memo.safe_below' depends on axioms: [propext, Quot.sound]
+'BitSearch.Memo.no_false_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Memo.discharged' depends on axioms: [propext, Quot.sound]
+Checking BitMemoRender.lean
+'BitSearch.Memo.encode_ready' depends on axioms: [propext, Quot.sound]
+Checking CacheTransfer.lean
+'BitSearch.Memo.runDFS_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Memo.cached_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MaskLimit.lean
+'BitSearch.Fast.clear16' depends on axioms: [propext, Quot.sound]
+Checking FastBoardProof.lean
+'BitSearch.Fast.quiet_eq' depends on axioms: [propext, Quot.sound]
+'BitSearch.Fast.make_eq' depends on axioms: [propext, Quot.sound]
+'BitSearch.Fast.inCheck_eq' depends on axioms: [propext, Quot.sound]
+Checking FastGroupProof.lean
+'BitSearch.Fast.inspect_eq' depends on axioms: [propext, Quot.sound]
+'BitSearch.Fast.blackMask_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FastDiscard.lean
+'BitSearch.Fast.white_prefilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BitSearch.Fast.black_prefilter' depends on axioms: [propext, Classical.choice, Quot.sound]

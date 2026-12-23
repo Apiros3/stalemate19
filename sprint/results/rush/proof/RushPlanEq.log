@@ -1,0 +1,2 @@
+'Chess.Generator.Scan.Sprint.rushFiling_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Sprint.rushFeasible_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

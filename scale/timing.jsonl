@@ -1,0 +1,11 @@
+{"trial": "original", "mode": "reference", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 0, "wall": 6.74096, "cpu": 6.72032, "rss_KiB": 20624, "check_s": 6.569293}
+{"trial": "baseline", "mode": "reference", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 0, "wall": 3.45669, "cpu": 3.43975, "rss_KiB": 20744, "check_s": 3.28352}
+{"trial": "leaf", "mode": "reference", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 0, "wall": 0.91139, "cpu": 0.90518, "rss_KiB": 20932, "check_s": 0.751321}
+{"trial": "original", "mode": "reference", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 1, "wall": 6.75817, "cpu": 6.55394, "rss_KiB": 20668, "check_s": 6.628481}
+{"trial": "baseline", "mode": "reference", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 1, "wall": 3.77451, "cpu": 3.6701, "rss_KiB": 20744, "check_s": 3.563392}
+{"trial": "leaf", "mode": "reference", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 1, "wall": 1.16168, "cpu": 1.13633, "rss_KiB": 20736, "check_s": 0.950529}
+{"trial": "original", "mode": "reference", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 2, "wall": 7.65752, "cpu": 7.47232, "rss_KiB": 20804, "check_s": 7.426981}
+{"trial": "baseline", "mode": "reference", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 2, "wall": 3.48821, "cpu": 3.46518, "rss_KiB": 20452, "check_s": 3.31577}
+{"trial": "leaf", "mode": "reference", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 2, "wall": 1.21133, "cpu": 1.19775, "rss_KiB": 20992, "check_s": 0.994209}
+{"trial": "stages", "mode": "slow", "window": null, "label": "pilot18", "rows": null, "calls": null, "repeat": 0, "wall": 14.58779, "cpu": 13.49319, "rss_KiB": 26584}
+{"trial": "stages", "mode": "profile", "window": null, "label": "pilot18", "rows": null, "calls": null, "repeat": 0, "wall": 8.7236, "cpu": 8.57002, "rss_KiB": 26328}

@@ -1,0 +1,2 @@
+Coverage.checked : part Replay.odd Replay.even 8 [0, 7, 6, 14, 0, 17, 21] = true
+'Coverage.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

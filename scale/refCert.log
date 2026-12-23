@@ -1,0 +1,22 @@
+{"name": "Block17L00000", "level": 0, "wall": 4.21308, "cpu": 4.16671, "rss_KiB": 598236}
+{"name": "Block17L00001", "level": 0, "wall": 3.83113, "cpu": 3.80573, "rss_KiB": 597224}
+{"name": "Block17L00002", "level": 0, "wall": 4.55916, "cpu": 4.22285, "rss_KiB": 597496}
+{"name": "Block17L00003", "level": 0, "wall": 4.26542, "cpu": 4.22492, "rss_KiB": 597160}
+{"name": "Block18L00000", "level": 0, "wall": 4.72315, "cpu": 4.497, "rss_KiB": 597220}
+{"name": "Block18L00001", "level": 0, "wall": 3.5796, "cpu": 3.5631, "rss_KiB": 597608}
+{"name": "Block18L00002", "level": 0, "wall": 4.29467, "cpu": 4.21706, "rss_KiB": 597480}
+{"name": "Block18L00003", "level": 0, "wall": 4.53883, "cpu": 4.25605, "rss_KiB": 597428}
+{"name": "Branch17B00000", "level": 1, "wall": 0.60143, "cpu": 0.50059, "rss_KiB": 581744}
+{"name": "Branch17B00001", "level": 1, "wall": 0.47919, "cpu": 0.41009, "rss_KiB": 581748}
+{"name": "Branch18B00000", "level": 1, "wall": 0.44925, "cpu": 0.38651, "rss_KiB": 583772}
+{"name": "Branch18B00001", "level": 1, "wall": 0.4625, "cpu": 0.39865, "rss_KiB": 583728}
+{"name": "Branch17B00002", "level": 2, "wall": 0.80542, "cpu": 0.56546, "rss_KiB": 584028}
+{"name": "Branch18B00002", "level": 2, "wall": 0.42587, "cpu": 0.35766, "rss_KiB": 583972}
+{"name": "Replay", "level": 3, "wall": 2.29664, "cpu": 2.01174, "rss_KiB": 633772}
+{"tasks": 15, "wall": 39.542, "cpu": 37.584, "peak_worker_KiB": 633772}
+Branch17B00002.count : Branch17B00002.rows.length = 512
+Branch18B00002.count : Branch18B00002.rows.length = 512
+'Replay.oddAudit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Replay.evenAudit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Replay.finish' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+

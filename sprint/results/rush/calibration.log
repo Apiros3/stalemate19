@@ -1,0 +1,6 @@
+6 workers, each checking 2720 full pawn configurations
+All checks passed in 98.2 seconds. Median worker time 96.5 seconds.
+Throughput equivalent to 6.10 benchmark cores
+Projected coverage time 8.8 to 9.7 hours
+With a 25% scheduling and thermal margin, allow 12.1 hours.
+These figures exclude installation and the initial archive build. They are estimates.

@@ -1,0 +1,25 @@
+{"trial": "leaf", "mode": "prices", "window": 18, "label": "mix18_1", "rows": 1, "calls": 13, "repeat": 0, "wall": 0.13795, "cpu": 0.13613, "rss_KiB": 20932, "check_s": 0.009984}
+{"trial": "leaf", "mode": "bitboard", "window": 18, "label": "mix18_1", "rows": 1, "calls": 13, "repeat": 0, "wall": 0.15708, "cpu": 0.15303, "rss_KiB": 20808, "check_s": 0.012408}
+{"trial": "leaf", "mode": "reference", "window": 18, "label": "mix18_1", "rows": 1, "calls": 13, "repeat": 0, "wall": 0.17534, "cpu": 0.14422, "rss_KiB": 20520, "check_s": 0.010169}
+{"trial": "leaf", "mode": "prices", "window": 18, "label": "mix18_8", "rows": 8, "calls": 32, "repeat": 0, "wall": 0.41153, "cpu": 0.41018, "rss_KiB": 20760, "check_s": 0.215896}
+{"trial": "leaf", "mode": "bitboard", "window": 18, "label": "mix18_8", "rows": 8, "calls": 32, "repeat": 0, "wall": 0.41021, "cpu": 0.4077, "rss_KiB": 21180, "check_s": 0.215852}
+{"trial": "leaf", "mode": "reference", "window": 18, "label": "mix18_8", "rows": 8, "calls": 32, "repeat": 0, "wall": 0.46821, "cpu": 0.4612, "rss_KiB": 21048, "check_s": 0.272035}
+{"trial": "leaf", "mode": "prices", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 0, "wall": 1.02523, "cpu": 1.01736, "rss_KiB": 20524, "check_s": 0.819169}
+{"trial": "leaf", "mode": "bitboard", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 0, "wall": 1.11644, "cpu": 1.10255, "rss_KiB": 20808, "check_s": 0.921426}
+{"trial": "leaf", "mode": "reference", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 0, "wall": 1.17566, "cpu": 1.16562, "rss_KiB": 20528, "check_s": 0.945284}
+{"trial": "leaf", "mode": "prices", "window": 18, "label": "mix18_128", "rows": 128, "calls": 514, "repeat": 0, "wall": 3.64809, "cpu": 3.58764, "rss_KiB": 20760, "check_s": 3.447923}
+{"trial": "leaf", "mode": "bitboard", "window": 18, "label": "mix18_128", "rows": 128, "calls": 514, "repeat": 0, "wall": 3.17374, "cpu": 3.15378, "rss_KiB": 20968, "check_s": 2.974639}
+{"trial": "leaf", "mode": "reference", "window": 18, "label": "mix18_128", "rows": 128, "calls": 514, "repeat": 0, "wall": 3.63938, "cpu": 3.58101, "rss_KiB": 20668, "check_s": 3.441241}
+{"trial": "leaf", "mode": "prices", "window": 18, "label": "mix18_512", "rows": 512, "calls": 1856, "repeat": 0, "wall": 14.44537, "cpu": 13.98615, "rss_KiB": 21052, "check_s": 14.235837}
+{"trial": "leaf", "mode": "bitboard", "window": 18, "label": "mix18_512", "rows": 512, "calls": 1856, "repeat": 0, "wall": 14.13459, "cpu": 13.75707, "rss_KiB": 20820, "check_s": 13.888402}
+{"trial": "leaf", "mode": "reference", "window": 18, "label": "mix18_512", "rows": 512, "calls": 1856, "repeat": 0, "wall": 15.91567, "cpu": 14.87868, "rss_KiB": 20632, "check_s": 15.692377}
+{"trial": "leaf", "mode": "prices", "window": 17, "label": "uniform17", "rows": 512, "calls": 1514014, "repeat": 0, "wall": 14.22579, "cpu": 14.10719, "rss_KiB": 20280, "check_s": 14.048751}
+{"trial": "leaf", "mode": "bitboard", "window": 17, "label": "uniform17", "rows": 512, "calls": 1514014, "repeat": 0, "wall": 15.48689, "cpu": 15.22456, "rss_KiB": 20804, "check_s": 15.314441}
+{"trial": "leaf", "mode": "prices", "window": 18, "label": "uniform18", "rows": 512, "calls": 25701747, "repeat": 0, "wall": 14.1927, "cpu": 14.14215, "rss_KiB": 20504, "check_s": 13.984376}
+{"trial": "leaf", "mode": "bitboard", "window": 18, "label": "uniform18", "rows": 512, "calls": 25701747, "repeat": 0, "wall": 36.2171, "cpu": 36.11691, "rss_KiB": 30884, "check_s": 36.006412}
+{"trial": "leaf", "mode": "bitboard", "window": 18, "label": "promo18", "rows": 28, "calls": 264, "repeat": 0, "wall": 1.25844, "cpu": 1.25265, "rss_KiB": 20808, "check_s": 1.05133}
+{"trial": "leaf", "mode": "bitboard", "window": 18, "label": "retry18", "rows": 1, "calls": 1575483, "repeat": 0, "wall": 1.41846, "cpu": 1.40578, "rss_KiB": 20912, "check_s": 1.207285}
+{"trial": "leaf", "mode": "bitboard", "window": 18, "label": "large18", "rows": 1, "calls": 136400724, "repeat": 0, "wall": 90.56412, "cpu": 90.30302, "rss_KiB": 31072, "check_s": 90.377983}
+{"trial": "leaf", "mode": null, "window": null, "label": "single", "rows": null, "calls": null, "repeat": 0, "wall": 0.21585, "cpu": 0.21052, "rss_KiB": 18704}
+{"trial": "leaf", "mode": null, "window": null, "label": "small", "rows": null, "calls": null, "repeat": 0, "wall": 0.20477, "cpu": 0.20373, "rss_KiB": 18888}
+{"trial": "leaf", "mode": null, "window": null, "label": "next", "rows": null, "calls": null, "repeat": 0, "wall": 2.4627, "cpu": 2.44915, "rss_KiB": 20588}

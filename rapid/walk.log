@@ -1,0 +1,16 @@
+batch=8 path=[0, 7, 6, 14, 0, 17, 21, 12] children=1
+odd=0 even=2
+load_ms=0
+passed=true elapsed_ms=3424
+
+real	0m3.885s
+user	0m1.723s
+sys	0m0.014s
+batch=8 path=[0, 7, 6, 14, 0, 17, 21, 12] children=1
+load_ms=0
+passed=false elapsed_ms=657
+uncaught exception: Rejected subtree
+
+real	0m1.616s
+user	0m0.641s
+sys	0m0.010s

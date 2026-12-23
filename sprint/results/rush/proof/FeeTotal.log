@@ -1,0 +1,1 @@
+'Chess.Generator.Scan.Rapid.Origin.price_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

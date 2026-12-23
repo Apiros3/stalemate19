@@ -1,0 +1,2 @@
+'replay_implies_hit' depends on axioms: [propext, Quot.sound]
+The recursive search admitted all 19 plies and accepted the terminal board.

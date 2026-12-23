@@ -1,0 +1,2 @@
+Starting 18 1134 50
+{"indexed": false, "split": true, "packed": true, "fused": false, "plies": 18, "row": 1134, "cpp_nodes": 50, "rep": 0, "status": "pass", "wall_s": 70.298, "cpu_s": 69.445, "peak_KiB": 2889036, "returncode": 0}

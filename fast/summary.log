@@ -1,0 +1,37 @@
+Series, dataset, rows, visits, C++ and Lean CPU seconds, ratio
+paired sample 657 277602849 35.1814 156.1474 4.438
+beforeafter control 18 25579142 3.1328 11.4523 3.656
+Old Lean, new Lean CPU seconds and speedup 57.755 11.452 5.043
+paired control 18 25579142 2.9785 15.4032 5.171
+paired second 1 133040365 18.5239 89.7423 4.845
+measures first 1 136400724 17.8079 75.7307 4.253
+measures second 1 133040365 21.6103 91.3177 4.226
+measures control 18 25579142 4.2868 16.2388 3.788
+Separate band passes
+Additional rows, separate random draw
+holdout new17-00 40 0 0.0079 0.0085 1.076
+holdout new17-01 40 431 0.0084 0.0096 1.148
+holdout new17-02 40 15375 0.0109 0.0163 1.489
+holdout new17-03 40 142638 0.0305 0.0643 2.105
+holdout new17-04 40 1329014 0.176 0.431 2.449
+holdout new17-05 36 8984803 1.0763 3.3331 3.097
+holdout new17-07 9 22469017 2.4965 8.2242 3.294
+holdout new17-08 2 10039633 1.1796 4.8444 4.107
+holdout new18-00 40 0 0.0099 0.0098 0.989
+holdout new18-01 40 924 0.0165 0.0125 0.754
+holdout new18-02 40 13905 0.0118 0.0272 2.314
+holdout new18-03 40 187394 0.0352 0.087 2.471
+holdout new18-04 40 1278245 0.1773 0.5955 3.358
+holdout new18-05 36 17308140 1.8972 7.5393 3.974
+holdout new18-06 15 27461470 3.1063 12.8427 4.134
+holdout new18-07 10 30131946 3.6696 14.6129 3.982
+holdout new18-08 6 33953000 4.3075 20.3381 4.722
+holdout new18-09 3 103411682 14.612 68.0601 4.658
+holdout new18-10 1 122908587 14.6888 63.4644 4.321
+Held-out aggregate, rows, visits, CPU seconds, ratio 518 379636204 47.518 204.521 4.304
+Separate band CPU projection 2212.2 9656.4 4.365
+Pooled band CPU projection 2018.5 8544.9 4.233
+Archive visits 15275800915 paired sample projection, C++ and Lean DFS seconds, ratio 1934.7 9731.4 5.03
+Broad comparison, rows, calls, promotions, visits 190291 190319 28 324443800
+Distinct archive rows and visits checked 190455 1049859723
+Fractions of rows and visits 0.8669 0.0687

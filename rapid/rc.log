@@ -1,0 +1,4 @@
+'Chess.Generator.Scan.Rapid.runChecks_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Rapid.portion_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Rapid.range_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Generator.Scan.Rapid.batch_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

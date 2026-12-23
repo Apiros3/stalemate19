@@ -1,0 +1,1 @@
+'Chess.Generator.Scan.Sprint.rushWork_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+batch=9 path=[0, 0, 0, 0] children=34
+odd=29825 even=189870
+load_ms=4021
+passed=true elapsed_ms=1675
+
+real	0m6.509s
+user	0m2.840s
+sys	0m0.065s
