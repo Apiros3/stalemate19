@@ -1,0 +1,2 @@
+SprintForest.checked : Chess.LeastStalemate 19
+'SprintForest.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
