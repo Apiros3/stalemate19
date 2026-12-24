@@ -44,24 +44,24 @@ The [17-ply](../data/window17.txt) and [18-ply](../data/window18.txt) files supp
 
 ## Trust and recorded evidence
 
-The [24 December 2026 run](../evidence/2026-12-24/full.log) verified the constructive revision with Lean 4.19.0. It replayed 29,825 rows at 17 plies and 189,870 rows at 18 plies, then checked 1,742 packets and 580 joins. The [final check](../evidence/2026-12-24/CheckResult.log) validated every search checkpoint and imported `SprintForest.checked : Chess.LeastStalemate 19`.
+The [full verification](../evidence/2026-12-24/full.log) used Lean 4.19.0 to replay both input files and check 1,742 packets and 580 joins. The [final check](../evidence/2026-12-24/CheckResult.log) validated all 2,322 checkpoints and imported `SprintForest.checked : Chess.LeastStalemate 19`.
 
 The [audit](../evidence/2026-12-24/Audit.log) found only `propext` and `Quot.sound` in 18,496 safe declarations across 594 mathematical modules. The [final theorem](../evidence/2026-12-24/SprintForest.log) also depends on `Lean.ofReduceBool` for `native_decide`. This adds the compiler, native toolchain, linked code and runtime to the trusted base.
 
-The [23 December axiom report](../evidence/2026-12-23/CheckResult.log) belongs to the previous implementation. It includes `Classical.choice`, which is absent from the constructive theorem's dependencies.
+[Reproduce the verification](verification.md) or [inspect the generated proof](../evidence/2026-12-24/SprintForest.lean).
 
 ## Constructive parts of the proof
 
 The named decisions in [Stalemate.lean](../Stalemate.lean) work for any fixed length. For existence, `start_iff` relates the Boolean reference search to a legal history. For minimality, `least_iff_range` restricts the universal bound to the finitely many smaller lengths. Neither decision invokes the generated certificate.
 
-Several parts of the proof now use finite evidence directly.
+Several parts of the proof use finite evidence directly.
 
 - [Pin accounting](../Stalemate/Generation/Placement/PinSum.lean) constructs a selection function by induction over the finite list of tasks. It needs a witness only for members of that list.
 - [Pawn and king constraints](../Stalemate/Generation/Endpoint/EndpointPawn.lean) decide friendly occupancy by inspecting a board entry. [Reverse moves](../Stalemate/Search/Captures/PeelProgress.lean) reduce quantification over retained pieces to 64 squares and six kinds.
-- The [arithmetic tactic](../Stalemate/Tactic/ConstructiveOmega.lean) uses Lean's arithmetic solver and supplies decision instances for propositional steps in its proof term. The kernel checks the result. [The audit](../tools/Audit.lean) traverses actual proof dependencies to catch accidental use of classical instances or native evaluation.
+- The [arithmetic tactic](../Stalemate/Tactic/ConstructiveOmega.lean) uses Lean's arithmetic solver and supplies decision instances for propositional steps in its proof term. The kernel checks the result. [The audit](../tools/Audit.lean) traverses actual proof dependencies to check the axioms used by each declaration.
 
-A finite domain alone does not give a decision procedure for an arbitrary predicate. For example, a mask could assign the same unknown proposition to all 64 squares. [Counting](../Stalemate/Bounds/Ledger/Tally.lean) now requires a `DecidablePred` argument. Each [placement state](../Stalemate/Generation/Placement/PlacementGuards.lean) supplies procedures for its occupied, required, possible and capture masks. The proofs show that changing the procedure while preserving its predicate leaves the count unchanged.
+A finite domain alone does not give a decision procedure for an arbitrary predicate. For example, a mask could assign the same unknown proposition to all 64 squares. [Counting](../Stalemate/Bounds/Ledger/Tally.lean) requires a `DecidablePred` argument. Each [placement state](../Stalemate/Generation/Placement/PlacementGuards.lean) supplies procedures for its occupied, required, possible and capture masks. The proofs show that changing the procedure while preserving its predicate leaves the count unchanged.
 
-[Pin coverage](../Stalemate/Generation/Cover/CoverGeometry.lean) restricts its existential tests to lists proved to contain every possible pin. The [option table](../Stalemate/Generation/Cover/CoverTable.lean) enumerates admissible options. The [archive](../Stalemate/Certificate/Archive.lean) uses a hash to select a bucket, then compares full rows. Its membership theorem covers collisions and duplicate rows. [Finite library lemmas](../Stalemate/Constructive/) handle list operations, bit arithmetic, arrays and ranges without importing a classical proof of the same result.
+[Pin coverage](../Stalemate/Generation/Cover/CoverGeometry.lean) restricts its existential tests to lists proved to contain every possible pin. The [option table](../Stalemate/Generation/Cover/CoverTable.lean) enumerates admissible options. The [archive](../Stalemate/Certificate/Archive.lean) uses a hash to select a bucket, then compares full rows. Its membership theorem covers collisions and duplicate rows. [Finite library lemmas](../Stalemate/Constructive/) handle list operations, bit arithmetic, arrays and ranges.
 
 Run `./verify audit` after building to inspect dependencies. It checks all safe declarations in the mathematical modules, including private auxiliary results. Its only permitted axioms are `propext` and `Quot.sound`. The elaborator implementation is outside this set of declarations. Its output is part of the proofs being checked. Run `./verify smoke` to check the same subtree with both cache modes, including native decisions and replay transfer. The [final check](../tools/CheckResult.lean) requires the exact minimum theorem and allows only `propext`, `Quot.sound` and `Lean.ofReduceBool`. A successful sample does not establish complete coverage.
