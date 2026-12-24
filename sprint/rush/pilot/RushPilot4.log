@@ -1,1 +1,0 @@
-'RushPilot4.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

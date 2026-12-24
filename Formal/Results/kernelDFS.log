@@ -1,4 +1,0 @@
-'Chess.Generator.Scan.Recorded.Row41.search' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Chess.Generator.Scan.Recorded.Row384.search' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Chess.Generator.Scan.Recorded.Row608.search' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Chess.Generator.Scan.Recorded.Row634.search' depends on axioms: [propext, Classical.choice, Quot.sound]

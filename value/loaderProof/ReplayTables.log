@@ -1,2 +1,0 @@
-'Replay.oddTables' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
-'Replay.evenTables' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]

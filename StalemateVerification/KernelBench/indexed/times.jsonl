@@ -1,7 +1,0 @@
-{"indexed": true, "split": false, "packed": true, "fused": false, "plies": 17, "row": 41, "cpp_nodes": 1, "rep": 0, "status": "pass", "wall_s": 7.047, "cpu_s": 6.233, "peak_KiB": 1063552, "returncode": 0}
-{"indexed": true, "split": false, "packed": true, "fused": false, "plies": 18, "row": 608, "cpp_nodes": 1, "rep": 0, "status": "pass", "wall_s": 6.69, "cpu_s": 5.68, "peak_KiB": 914700, "returncode": 0}
-{"indexed": true, "split": false, "packed": true, "fused": false, "plies": 17, "row": 8459, "cpp_nodes": 10, "rep": 0, "status": "memory", "wall_s": 18.196, "cpu_s": 14.2, "peak_KiB": 1792416, "returncode": -9}
-{"indexed": true, "split": false, "packed": true, "fused": false, "plies": 18, "row": 1204, "cpp_nodes": 10, "rep": 0, "status": "memory", "wall_s": 15.202, "cpu_s": 13.378, "peak_KiB": 1794764, "returncode": -9}
-{"indexed": true, "split": false, "packed": true, "fused": false, "plies": 17, "row": 122, "cpp_nodes": 20, "rep": 0, "status": "memory", "wall_s": 13.095, "cpu_s": 12.686, "peak_KiB": 1792424, "returncode": -9}
-{"indexed": true, "split": false, "packed": true, "fused": false, "plies": 18, "row": 17252, "cpp_nodes": 20, "rep": 0, "status": "memory", "wall_s": 14.034, "cpu_s": 12.508, "peak_KiB": 1793040, "returncode": -9}
-{"indexed": true, "split": false, "packed": true, "fused": false, "plies": 18, "row": 3, "cpp_nodes": 12202, "rep": 0, "status": "memory", "wall_s": 13.516, "cpu_s": 13.233, "peak_KiB": 1792748, "returncode": -9}

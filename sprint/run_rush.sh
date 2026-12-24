@@ -1,24 +1,30 @@
 #!/usr/bin/env bash
-# Source-only checker. No long computation unless explicitly selected.
 set -euo pipefail
 cd "$(dirname "$0")"
-jobs=${JOBS:-10}
+jobs=${JOBS:-6}
 full=(python3 runner/forest.py runs/rush-full --credits runner/credits.txt --direct-batches 18 --jobs "$jobs")
-build_checker() {
-    lean --version | grep -F '4.19.0'
-    python3 rbuild.py RushPlugin SprintFrontier RushTiming RushVectorTiming
-    python3 runner/recheck.py
-}
-case "${1:-report}" in
-  report) python3 rush/rush_report.py ;;
+
+case "${1:-}" in
   bootstrap)
-    (cd .. && JOBS="$jobs" bash run_checks.sh archive)
-    build_checker ;;
-  build) build_checker ;;
-  calibrate) python3 rush/calibrate.py --jobs "$jobs" ;;
-  demo) python3 runner/forest.py runs/rush-demo --root 11 1 0 6 0 2 2 1 --units 1 --jobs 1 --resume ;;
-  batch18) python3 runner/forest.py runs/rush-batch18 --root 18 --units 24 --jobs "$jobs" --no-archive --resume ;;
+    lean --version | grep -F '4.19.0'
+    (
+      cd ..
+      python3 StalemateVerification/check.py --jobs "$jobs"
+      python3 check_new.py "$jobs"
+      python3 check_formal.py "$jobs"
+      python3 check_extension.py "$jobs"
+      python3 scale/build.py "$jobs"
+      python3 scale/certify.py bitboard scale/inputs/full17.txt scale/inputs/full18.txt \
+        scale/proofAll --jobs "$jobs" --size 1024 --resume
+      python3 value/certTables.py
+      python3 scale/finalize.py
+    )
+    python3 rbuild.py RushPlugin SprintFrontier
+    python3 runner/recheck.py ;;
   plan) "${full[@]}" --emit ;;
   full) "${full[@]}" --resume ;;
-  *) echo 'Use report, bootstrap, build, calibrate, demo, batch18, plan or full' >&2;exit 2 ;;
+  check)
+    export LEAN_PATH="runner/proof:out:../rapid/out:../scale/out:../.extension:../.formal:../.checked:../StalemateVerification/.build:../value/loaderProof:../scale/proofAll:runs/rush-full"
+    lean -j1 -DwarningAsError=true results/rush/full-2026-12-23/CheckResult.lean ;;
+  *) echo 'Usage: bash sprint/run_rush.sh {bootstrap|plan|full|check}' >&2; exit 2 ;;
 esac

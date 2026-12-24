@@ -16,13 +16,8 @@
 __pycache__/
 *.pyc
 
-# Proof sources and logs generated during replay and coverage
-/scale/proofAll/Block*
-/scale/proofAll/Branch*
-/scale/proofFast/
-/value/loaderProof/CheckLoad*
-/scale/proofPrefix/
-/scale/prefixCoverage/
-/value/pilotTables/
+# Generated archive and search certificates
+/scale/proofAll/
+/value/loaderProof/
 /sprint/runs/
 .DS_Store

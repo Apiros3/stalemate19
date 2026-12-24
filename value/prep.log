@@ -1,9 +1,0 @@
-lean ProbeCheck.log 0.5 
-leanc /workspace/scratch/7d5ffd8324a2/value/loaderProof/ProbeCheck.o 0.52 
-lean ProbeAll.log 0.51 
-leanc /workspace/scratch/7d5ffd8324a2/value/loaderProof/ProbeAll.o 0.13 
-leanc /workspace/scratch/7d5ffd8324a2/value/loaderProof/ProbeAll.so 0.32 
-lean CheckLoad17.log 13.49 'CopyBlock17L00029.good' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
-
-lean CheckLoad18.log 78.17 'CopyBlock18L00185.good' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
-

@@ -1,5 +1,0 @@
-Matched numerical input and packed tables for PriceNegative
-Matched numerical input and packed tables for PriceCompact
-17 plies. 29825 archived rows and 21851 replayed.
-18 plies. 189870 archived rows and 81001 replayed.
-219723 numerical configurations. 102880 searches. 817093 nodes.

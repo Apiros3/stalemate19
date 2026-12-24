@@ -1,7 +1,0 @@
-{"trial": "leaf", "mode": "prices", "window": 18, "label": "mix18_1", "rows": 1, "calls": 13, "repeat": 0, "wall": 5.69355, "cpu": 5.67434, "rss_KiB": 22676, "check_s": 0.015447}
-{"trial": "leaf", "mode": "bitboard", "window": 18, "label": "mix18_1", "rows": 1, "calls": 13, "repeat": 0, "wall": 6.00022, "cpu": 5.97824, "rss_KiB": 22972, "check_s": 0.02394}
-{"trial": "leaf", "mode": "reference", "window": 18, "label": "mix18_1", "rows": 1, "calls": 13, "repeat": 0, "wall": 6.00926, "cpu": 5.99188, "rss_KiB": 22680, "check_s": 0.032635}
-{"trial": "leaf", "mode": "prices", "window": 18, "label": "mix18_8", "rows": 8, "calls": 32, "repeat": 0, "wall": 6.11474, "cpu": 6.09933, "rss_KiB": 22680, "check_s": 0.213136}
-{"trial": "leaf", "mode": "bitboard", "window": 18, "label": "mix18_8", "rows": 8, "calls": 32, "repeat": 0, "wall": 6.79123, "cpu": 6.74769, "rss_KiB": 22948, "check_s": 0.482303}
-{"trial": "leaf", "mode": "reference", "window": 18, "label": "mix18_8", "rows": 8, "calls": 32, "repeat": 0, "wall": 7.20701, "cpu": 7.16354, "rss_KiB": 22596, "check_s": 0.545106}
-{"trial": "leaf", "mode": "prices", "window": 18, "label": "mix18_32", "rows": 32, "calls": 114, "repeat": 0, "wall": 6.82091, "cpu": 6.77748, "rss_KiB": 22680, "check_s": 1.22058}

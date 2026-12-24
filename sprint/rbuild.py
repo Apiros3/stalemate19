@@ -23,8 +23,7 @@ def make(name,objs):
 if __name__=='__main__':
  for n in sys.argv[1:]:
     objects={};make(n,objects)
-    if n.endswith(('Bench','Probe','Frontier','Driver','Rate','Timing','Sample')):
-        extra=[here/'timer.c'] if n.endswith(('Bench','Timing','Rate','Sample')) else []
-        sp.run(['leanc','-O3','-o',out/n,*extra,*objects.values()],cwd=here,env=base.env,check=True)
-    elif n.endswith('Plugin'):
+    if n=='SprintFrontier':
+        sp.run(['leanc','-O3','-o',out/n,*objects.values()],cwd=here,env=base.env,check=True)
+    elif n=='RushPlugin':
         sp.run(['leanc','-shared','-o',out/(n+'.so'),*objects.values()],cwd=here,env=base.env,check=True)

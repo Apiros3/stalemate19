@@ -1,3 +1,0 @@
-'Chess.Generator.Scan.Rapid.Origin.owners_eq' depends on axioms: [propext, Quot.sound]
-'Chess.Generator.Scan.Rapid.Origin.fixed_eq' depends on axioms: [propext, Quot.sound]
-'Chess.Generator.Scan.Rapid.Origin.initial_eq' depends on axioms: [propext, Quot.sound]

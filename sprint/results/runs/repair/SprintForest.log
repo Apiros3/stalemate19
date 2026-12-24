@@ -1,2 +1,0 @@
-SprintForest.checked : Split.good 11 [1, 0, 6, 0, 2, 2, 1] = true
-'SprintForest.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

@@ -1,4 +1,0 @@
-Starting 18 1134 50
-{"indexed": false, "split": true, "packed": true, "fused": false, "plies": 18, "row": 1134, "cpp_nodes": 50, "rep": 0, "status": "memory", "wall_s": 36.7, "cpu_s": 35.983, "peak_KiB": 1793012, "returncode": -9}
-Starting 17 4467 50
-{"indexed": false, "split": true, "packed": true, "fused": false, "plies": 17, "row": 4467, "cpp_nodes": 50, "rep": 0, "status": "memory", "wall_s": 41.868, "cpu_s": 40.517, "peak_KiB": 1795552, "returncode": -9}

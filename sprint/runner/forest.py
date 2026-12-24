@@ -20,7 +20,7 @@ import time
 HERE = Path(__file__).resolve().parent
 SPRINT = HERE.parent
 BASE = SPRINT.parent
-ROOT = BASE / 'StalemateFast' if (BASE / 'StalemateFast').is_dir() else BASE
+ROOT = BASE
 OUT = SPRINT / 'out'
 PLUGIN = OUT / 'RushPlugin.so'
 PRELUDE = '''open Chess Chess.Cpp Chess.Generator Chess.Generator.Scan Ticket Sprint.Cert
@@ -283,7 +283,7 @@ class Runner:
         # Paths to outputs take precedence over loose development files.
         self.paths = [HERE/'proof', OUT, SPRINT, HERE, SPRINT/'end', SPRINT/'walk', SPRINT/'fee', SPRINT/'promo', SPRINT/'rush', SPRINT/'rushplan', SPRINT/'rushwalk', SPRINT/'rushchecks',
                       BASE/'estimate', BASE/'rapid/out', BASE/'scale/out',
-                      ROOT/'.extension', BASE/'latest/StalemateFast/.extension',
+                      ROOT/'.extension',
                       ROOT/'.formal', ROOT/'.checked', ROOT/'StalemateVerification/.build',
                       *[BASE/x for x in ['bridge', 'step', 'value', 'simulation', 'invariant']]]
         self.paths = [d for d in self.paths if d.is_dir()]

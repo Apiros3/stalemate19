@@ -1,9 +1,0 @@
-1 packets, 1 joins, 1 packets using archive
-{"node": "SprintPacket5e7999994785a64ef756", "wall": 29.9164, "cpu": 25.7248, "rss_KiB": 746204}
-{"compiled": 1}
-{"node": "SprintForest", "wall": 1.8409, "cpu": 1.8185, "rss_KiB": 710136}
-{"compiled": 1}
-SprintForest.checked : Split.good 11 [1, 0, 6, 0, 2, 2, 1] = true
-'SprintForest.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
-
-Elapsed seconds 32.492

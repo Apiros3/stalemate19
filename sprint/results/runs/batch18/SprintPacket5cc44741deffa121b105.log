@@ -1,1 +1,0 @@
-'SprintPacket5cc44741deffa121b105.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

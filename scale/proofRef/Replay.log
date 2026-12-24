@@ -1,5 +1,0 @@
-Branch17B00002.count : Branch17B00002.rows.length = 512
-Branch18B00002.count : Branch18B00002.rows.length = 512
-'Replay.oddAudit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
-'Replay.evenAudit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
-'Replay.finish' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

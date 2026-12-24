@@ -1,1 +1,0 @@
-'ForestLeaf_9_0_0_0_0_3R10C12.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

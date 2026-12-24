@@ -1,2 +1,0 @@
-Starting 17 4467 50
-{"indexed": false, "split": true, "packed": true, "fused": false, "plies": 17, "row": 4467, "cpp_nodes": 50, "rep": 0, "status": "pass", "wall_s": 101.667, "cpu_s": 101.827, "peak_KiB": 3129636, "returncode": 0}

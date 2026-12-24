@@ -25,7 +25,7 @@ def main():
     stamp = PROOF/'confirmed.json'
     stamp.unlink(missing_ok=True)
     paths = [PROOF, BASE/'rapid/out', BASE/'scale/out', ROOT/'.extension',
-             BASE/'latest/StalemateFast/.extension', ROOT/'.formal',
+             ROOT/'.formal',
              ROOT/'.checked', ROOT/'StalemateVerification/.build']
     env = dict(os.environ, LEAN_PATH=os.pathsep.join(map(str, paths)), TMPDIR=str(PROOF))
     order = []

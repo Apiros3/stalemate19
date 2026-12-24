@@ -1,5 +1,5 @@
 """Strictly check the current formalization in a fresh directory.
-Run after StalemateVerification/check.py --keep and check_new.py."""
+Run after StalemateVerification/check.py and check_new.py."""
 from pathlib import Path
 import os, re, sys, subprocess as sp, concurrent.futures as pool
 from collections import Counter

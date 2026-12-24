@@ -1,2 +1,0 @@
-SprintNode_18_5.checked : Split.good 18 [5] = true
-'SprintNode_18_5.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

@@ -3,7 +3,6 @@ from pathlib import Path
 import concurrent.futures as cf, os,re,subprocess as sp,sys,time,hashlib
 here=Path(__file__).resolve().parent
 root=here.parent
-if (root/'StalemateFast').is_dir():root=root/'StalemateFast'
 core=root/'StalemateVerification'
 out=here/'out'
 out.mkdir(exist_ok=True)
@@ -38,11 +37,11 @@ def build(n):
  cmd(['leanc','-O3','-fPIC','-DLEAN_EXPORTING','-fno-semantic-interposition','-DNDEBUG','-c',c,'-o',o])
  print(n,round(time.monotonic()-t,2),flush=True)
 def main():
- jobs=int(sys.argv[1]);names=sys.argv[2:] or ['TicketMain']
+ jobs=int(sys.argv[1]);names=['TicketQuick','ScanRates']
  todo=expand(names)
  print('Total',len(todo),flush=True)
  orig={n for n in todo if mods[n].parent!=here}
- large=['OpeningCost','Screen','OpeningFirst','Loyd','BlackOpening','Trial2','LayoutStart','CppDistance','Opening','GuardOpening','FlipOpening']
+ large=['OpeningCost','Screen','OpeningFirst','Loyd','BlackOpening','LayoutStart','CppDistance','Opening','GuardOpening','FlipOpening']
  with cf.ThreadPoolExecutor(jobs) as w:
   list(w.map(build,sorted(orig-set(large))))
  for n in large:
@@ -53,13 +52,8 @@ def main():
   assert avail
   for n in sorted(avail):build(n)
   todo-=avail
- if 'TicketMain' in names:
-  objects=[n+'.o' for n in sorted(expand(['TicketMain']))]
-  cmd(['leanc','-O3','-o','ticket',*objects])
-  print('Built ticket')
-  plugin=[n+'.o' for n in sorted(expand(['TicketQuick']))]
-  cmd(['leanc','-shared','-o','TicketQuick.so',*plugin])
-  print('Built native Lean modules for --plugin')
-  files=[mods[n] for n in sorted(expand(['TicketMain']))]
-  (out/'source.sha256').write_text(''.join(hashlib.sha256(x.read_bytes()).hexdigest()+'  '+x.name+'\n' for x in files))
+ plugin=[n+'.o' for n in sorted(expand(['TicketQuick']))]
+ cmd(['leanc','-shared','-o','TicketQuick.so',*plugin])
+ files=[mods[n] for n in sorted(expand(names))]
+ (out/'source.sha256').write_text(''.join(hashlib.sha256(x.read_bytes()).hexdigest()+'  '+x.name+'\n' for x in files))
 if __name__=='__main__':main()

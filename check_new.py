@@ -5,7 +5,7 @@ root=Path(__file__).resolve().parent
 core=root/'StalemateVerification'
 archive=Path(os.environ.get('ARCHIVE_IMPORTS',core/'.build')).resolve()
 if not (archive/'Verification.olean').is_file():
- sys.exit('Run python3 StalemateVerification/check.py --jobs 4 --keep first.')
+ sys.exit('Run python3 StalemateVerification/check.py --jobs 4 first.')
 out=root/'.checked'
 out.mkdir(exist_ok=True)
 env=dict(os.environ,LEAN_PATH=os.pathsep.join([str(out),str(archive)]),TMPDIR=str(out))

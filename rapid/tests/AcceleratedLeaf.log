@@ -1,7 +1,0 @@
-Wed Dec 23 13:38:44 UTC 2026
-'Specific.checkedAgain' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
-
-real	0m11.724s
-user	0m9.666s
-sys	0m0.167s
-Wed Dec 23 13:38:56 UTC 2026
