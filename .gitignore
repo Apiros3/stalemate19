@@ -1,23 +1,14 @@
-# Local Lean and native builds
-/.checked/
-/.formal/
-/.extension/
-/StalemateVerification/.build/
-/scale/out/
-/rapid/out/
-/sprint/out/
-/sprint/runner/proof/
+# Local Lean builds and generated certificates
+/.build/
+/.lake/
 *.olean
 *.ilean
 *.o
 *.so
 *.stamp
 *.lock
+
+# Local Python and editor files
 __pycache__/
 *.pyc
-
-# Generated archive and search certificates
-/scale/proofAll/
-/value/loaderProof/
-/sprint/runs/
 .DS_Store

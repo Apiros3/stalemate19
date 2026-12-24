@@ -1,0 +1,76 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+jobs=${JOBS:-6}
+if [[ ! $jobs =~ ^[1-9][0-9]*$ ]]; then
+  echo 'JOBS must be a positive integer.' >&2
+  exit 2
+fi
+
+audit() {
+  LEAN_PATH=".build/lib" lean -j1 -s 262144 -DwarningAsError=true tools/Audit.lean
+}
+
+build() {
+  python3 tools/build.py --jobs "$jobs"
+  audit
+}
+
+replay() {
+  local source=$1 work=$2 block=$3
+  python3 tools/replay.py bitboard "$source/window17.txt" "$source/window18.txt" \
+    "$work/replay" --size "$block" --jobs "$jobs" --resume
+  python3 tools/loader.py --proof "$work/replay" --out "$work/loader"
+  python3 tools/transfer.py --proof "$work/replay" --loader "$work/loader"
+  LEAN_PATH=".build/lib:$work/loader:$work/replay" \
+    lean -j1 -s 262144 -DwarningAsError=true tools/CheckReplay.lean
+}
+
+forest() {
+  python3 tools/forest.py .build/full --credits data/batches.txt --direct-batches 18 \
+    --jobs "$jobs" "$@"
+}
+
+check() {
+  forest --check-only
+  LEAN_PATH=".build/lib:.build/loader:.build/replay:.build/full" \
+    lean -j1 -s 262144 -DwarningAsError=true tools/CheckResult.lean
+}
+
+smoke() {
+  local work=.build/smoke
+  mkdir -p "$work"
+  for n in 17 18; do
+    head -n 3 "data/window$n.txt" > "$work/window$n.txt"
+  done
+  replay "$work" "$work" 2
+  local args=(--root 11 1 0 6 0 2 2 1 --units 1 --jobs 1
+              --archive "$work/replay" --loader "$work/loader")
+  python3 tools/forest.py "$work/tree" "${args[@]}" --resume
+  python3 tools/forest.py "$work/tree" "${args[@]}" --check-only
+  python3 tools/forest.py "$work/direct" "${args[@]}" --no-archive --resume
+  for tree in tree direct; do
+    LEAN_PATH=".build/lib:$work/loader:$work/replay:$work/$tree" \
+      lean -j1 -s 262144 -DwarningAsError=true tools/CheckSample.lean
+  done
+  echo 'Sample verified. This subtree does not prove the full minimum.'
+}
+
+usage() {
+  echo 'Usage: ./verify {build|audit|smoke|bootstrap|plan|full|progress|check|all}'
+}
+
+if [[ $# != 1 ]]; then usage >&2; exit 2; fi
+case $1 in
+  build) build ;;
+  audit) python3 tools/build.py --check; audit ;;
+  smoke) build; smoke ;;
+  bootstrap) build; replay data .build 1024 ;;
+  plan) forest --emit ;;
+  full) forest --resume ;;
+  progress) python3 tools/progress.py ;;
+  check) check ;;
+  all) build; replay data .build 1024; forest --resume; check ;;
+  -h|--help) usage ;;
+  *) usage >&2; exit 2 ;;
+esac

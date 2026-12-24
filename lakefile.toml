@@ -1,0 +1,5 @@
+name = "stalemate19"
+defaultTargets = ["Stalemate"]
+
+[[lean_lib]]
+name = "Stalemate"

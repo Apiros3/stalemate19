@@ -8,5 +8,8 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - run: sha256sum --quiet -c SHA256SUMS
-      - run: bash -n sprint/run_rush.sh
-      - run: git ls-files -z '*.py' | xargs -0 python3 -m py_compile
+      - run: python3 tools/manifest.py
+      - run: bash -n verify && ./verify --help
+      - run: python3 -m py_compile tools/*.py
+      - run: python3 tools/build.py --graph
+      - run: python3 tools/test_tools.py
