@@ -8,7 +8,9 @@ SprintForest.checked : Chess.LeastStalemate 19
 
 The [witness game](Stalemate/Chess/Loyd.lean) supplies the upper bound. The lower bound excludes every shorter history by combining mathematical reductions with a finite search. Read the [proof guide](docs/proof.md) for the game, the reduction to two search budgets and the argument that pruning preserves possible solutions.
 
-**Verification status.** The [recorded run](evidence/2026-12-23/) passed on 23 December 2026, before the module reorganization and proof changes. It checked 1,742 packets and 580 joins across 19 batches. The [independent import](evidence/2026-12-23/CheckResult.lean) and [axiom report](evidence/2026-12-23/CheckResult.log) refer to that run. Regenerate the certificate for this source tree before reporting a new full verification.
+**Verified on 24 December 2026 without `Classical.choice`.** Lean 4.19.0 checked [revision 4c830d8](https://github.com/Apiros3/stalemate19/tree/4c830d81fc12de4c6cfe738c1494424a944ce6ed) across all 19 batches. The [full run](evidence/2026-12-24/full.log) completed 431 replay tasks, 1,742 search packets and 580 joins. A [second check](evidence/2026-12-24/CheckResult.log) validated all 2,322 search checkpoints and imported the [final theorem](evidence/2026-12-24/SprintForest.lean).
+
+The [handwritten proof audit](evidence/2026-12-24/Audit.log) found only `propext` and `Quot.sound` across 18,496 safe declarations in 594 modules. The [final axiom report](evidence/2026-12-24/SprintForest.log) also lists `Lean.ofReduceBool` because the exhaustive search uses native evaluation.
 
 ## Reproduce the result
 
@@ -21,7 +23,9 @@ JOBS=10 ./verify full
 ./verify check
 ```
 
-Or use `JOBS=6 ./verify all` for the three verification stages together. Reduce `JOBS` on memory-constrained machines. A previous run on an Intel Core Ultra 7 265U under WSL2 took about an hour for setup and 5 h 38 min by the clock for the full search. The [runner log](evidence/2026-12-23/full.log) reports 18,557 seconds for the search. The reason for the difference is unknown. These timings are historical.
+Or use `JOBS=6 ./verify all` to run all three stages with six workers. Reduce `JOBS` on memory-constrained machines.
+
+On an Intel Core Ultra 7 265U under WSL2, the [recorded run](evidence/2026-12-24/full.log) took **6 h 00 min 35 s** from start to final check. Setup and replay took 43 min 10 s with six workers. The search took 5 h 17 min 18 s with ten workers, followed by 7 s for the final check.
 
 | Command | Effect |
 | --- | --- |
@@ -57,4 +61,4 @@ For editor use, `lake build Stalemate` provides the public import. Lake uses its
 
 The [witness](Stalemate/Chess/Loyd.lean) uses no axioms. The [audit](tools/Audit.lean) checks all safe declarations in the handwritten mathematical modules, including private lemmas, decision procedures, search correctness and certificate assembly. It permits only `propext` and `Quot.sound`. The tactic implementation runs at elaboration time. The kernel checks the proof terms it produces.
 
-The [replay](tools/CheckReplay.lean), [sample](tools/CheckSample.lean) and [final check](tools/CheckResult.lean) additionally permit `Lean.ofReduceBool` for `native_decide`. All reject `Classical.choice`. Native evaluation adds the compiler, linked code, native toolchain and runtime to the trusted base. The [proof guide](docs/proof.md#constructive-parts-of-the-proof) explains the finite decisions and distinguishes the archived run from this revision.
+The [replay](tools/CheckReplay.lean), [sample](tools/CheckSample.lean) and [final check](tools/CheckResult.lean) additionally permit `Lean.ofReduceBool` for `native_decide`. All reject `Classical.choice`. Native evaluation adds the compiler, linked code, native toolchain and runtime to the trusted base. The [proof guide](docs/proof.md#constructive-parts-of-the-proof) explains the finite decisions used in the proof.

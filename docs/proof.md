@@ -44,7 +44,11 @@ The [17-ply](../data/window17.txt) and [18-ply](../data/window18.txt) files supp
 
 ## Trust and recorded evidence
 
-The [23 December 2026 run](../evidence/2026-12-23/full.log) checked 1,742 packets and 580 joins. Its [axiom report](../evidence/2026-12-23/CheckResult.log) lists `propext`, `Classical.choice`, `Lean.ofReduceBool` and `Quot.sound`. The large Boolean checks use `native_decide`, so their validity also depends on the compiler, native toolchain, linked code and runtime. The archived logs document that revision. A fresh build and full run are needed to establish the result for changed sources.
+The [24 December 2026 run](../evidence/2026-12-24/full.log) verified the constructive revision with Lean 4.19.0. It replayed 29,825 rows at 17 plies and 189,870 rows at 18 plies, then checked 1,742 packets and 580 joins. The [final check](../evidence/2026-12-24/CheckResult.log) validated every search checkpoint and imported `SprintForest.checked : Chess.LeastStalemate 19`.
+
+The [audit](../evidence/2026-12-24/Audit.log) found only `propext` and `Quot.sound` in 18,496 safe declarations across 594 mathematical modules. The [final theorem](../evidence/2026-12-24/SprintForest.log) also depends on `Lean.ofReduceBool` for `native_decide`. This adds the compiler, native toolchain, linked code and runtime to the trusted base.
+
+The [23 December axiom report](../evidence/2026-12-23/CheckResult.log) belongs to the previous implementation. It includes `Classical.choice`, which is absent from the constructive theorem's dependencies.
 
 ## Constructive parts of the proof
 

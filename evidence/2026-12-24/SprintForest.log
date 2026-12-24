@@ -1,0 +1,2 @@
+SprintForest.checked : LeastStalemate 19
+'SprintForest.checked' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]

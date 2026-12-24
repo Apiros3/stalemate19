@@ -1,0 +1,14 @@
+1742 packets, 580 joins, 1714 packets using archive
+{"reused": 1742}
+{"reused": 48}
+{"reused": 240}
+{"reused": 162}
+{"reused": 110}
+{"reused": 19}
+{"reused": 1}
+SprintForest.checked : LeastStalemate 19
+'SprintForest.checked' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+
+Elapsed seconds 3.525
+SprintForest.checked : Chess.LeastStalemate 19
+'SprintForest.checked' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
