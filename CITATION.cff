@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the proof or its verification tools."
+title: "The shortest stalemate in chess: 19 plies, verified in Lean 4"
+type: software
+license: MIT
+authors:
+  - family-names: Kamegai
+    given-names: Tadayoshi
+    orcid: "https://orcid.org/0000-0002-2199-592X"
+repository-code: "https://github.com/Apiros3/stalemate19"
+abstract: >-
+  The shortest possible stalemate in chess occurs on White’s tenth move.
+  From the standard starting position, that takes 19 plies, one ply for
+  each move by either player. This repository contains a Lean 4 proof
+  of the minimum under the formalized chess rules.
+keywords:
+  - chess
+  - stalemate
+  - Lean 4
+  - formal verification
+  - computer chess
+  - exhaustive search

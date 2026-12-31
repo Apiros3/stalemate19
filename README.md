@@ -1,4 +1,4 @@
-# Stalemate in 19 plies
+# The shortest stalemate in chess: 19 plies, verified in Lean 4
 
 **The shortest possible stalemate in chess occurs on White’s tenth move.** From the standard starting position, that takes 19 plies, one ply for each move by either player.
 
@@ -9,6 +9,8 @@ SprintForest.checked : Chess.LeastStalemate 19
 ```
 
 ## A game that reaches the minimum
+
+[Sam Loyd, *Le Sphinx* (1866)](https://www.ozproblems.com/walkabout/walkabout2021/feb27)
 
 ```text
 1. e3   a5    2. Qh5   Ra6   3. Qxa5  h5
@@ -28,6 +30,10 @@ The key observation is that four moves can return the board to its starting posi
 The proof groups those four lengths into two exhaustive searches. Lean checks that the search covers every candidate, that each pruning rule preserves possible solutions, and that neither search finds a stalemate.
 
 [Read the proof guide](docs/proof.md) · [Inspect the final proof](evidence/2026-12-24/SprintForest.lean) · [View the verification log](evidence/2026-12-24/CheckResult.log)
+
+## Related work
+
+In parallel, [Richard Bean’s project](https://richardbean.id.au/chess/stalemates.html) obtained the same lower bound with C++ and Rust searches and reported 183,469 games ending in stalemate after 19 plies, reaching 14 final positions. The Lean theorem here establishes the minimum. The enumeration is described in [Bean’s repository](https://github.com/RichardBean/shortest-stalemate).
 
 ## Verify the result
 

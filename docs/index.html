@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The shortest stalemate in chess: 19 plies, verified in Lean 4 | Tadayoshi Kamegai</title>
+<meta name="description" content="The shortest possible stalemate in chess occurs on White’s tenth move. Sam Loyd’s 19-ply game and Tadayoshi Kamegai’s Lean 4 proof of the minimum.">
+<meta name="author" content="Tadayoshi Kamegai">
+<link rel="canonical" href="https://apiros3.github.io/stalemate19/">
+<meta property="og:title" content="The shortest stalemate in chess">
+<meta property="og:description" content="19 plies, verified in Lean 4. Play through Sam Loyd’s game and inspect the proof.">
+<meta property="og:url" content="https://apiros3.github.io/stalemate19/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"The shortest stalemate in chess: 19 plies, verified in Lean 4","author":{"@type":"Person","name":"Tadayoshi Kamegai","sameAs":"https://orcid.org/0000-0002-2199-592X"},"programmingLanguage":"Lean 4","license":"https://opensource.org/license/mit","codeRepository":"https://github.com/Apiros3/stalemate19","url":"https://apiros3.github.io/stalemate19/"}</script>
+<style>
+:root{--ink:#192b29;--teal:#086756;--paper:#faf8f1;--line:#d4d9cd}
+*{box-sizing:border-box}
+body{max-width:1130px;margin:auto;padding:0 5%;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+a{color:var(--teal);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+header,footer,.controls,.links{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{font-size:15px;padding:22px 0;border-bottom:1px solid var(--line)}
+header a,footer a{font-weight:600;text-decoration:none}
+main{display:grid;grid-template-columns:1.08fr 1fr;gap:6%;margin:52px 0;align-items:start}
+h1,h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.037em;text-wrap:balance}
+h1{font-size:clamp(44px,5.5vw,70px);line-height:1.02;margin:18px 0 24px}
+h2{font-size:34px;line-height:1.12;margin:0 0 12px}
+.label{color:var(--teal);font:600 13px/1.5 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.links{justify-content:flex-start;gap:20px;font-weight:600;font-size:15px;margin-top:24px}
+.cta{display:inline-block;color:white;background:var(--teal);text-decoration:none;padding:11px 16px;border-radius:5px}
+.cta:hover,button:hover{filter:brightness(.90)}
+figure{margin:0;width:100%;max-width:490px;justify-self:center}
+#board{display:grid;grid-template-columns:repeat(8,1fr);border:5px solid var(--ink);border-radius:4px;container-type:inline-size;background:#f5e8ce;aspect-ratio:1}
+#board span{display:grid;place-items:center;background:#f5e8ce;position:relative;font:10cqw/1 "DejaVu Sans","Segoe UI Symbol","Apple Symbols",sans-serif;color:#192421}
+#board .dark{background:#729688}#board .last{background:#e8bb60}#board .white{color:#fffdfa;-webkit-text-stroke:0.45cqw #17221f}
+#board small{position:absolute;color:#162724;font:600 2.5cqw/1 system-ui,sans-serif;-webkit-text-stroke:0;bottom:2%;right:4%}
+#board .rank{left:3%;top:3%}
+button{background:#eeeede;border:1px solid #d0d4c7;border-radius:4px;height:39px;min-width:40px;cursor:pointer;color:inherit;font:inherit}
+button:disabled{opacity:.4;cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #b6501e;outline-offset:2px}
+.controls{margin:12px 0;gap:5px;flex-wrap:nowrap}.controls output{text-align:center;font-size:15px;font-weight:600}
+figcaption{text-align:center;font-size:14px}
+.moves{margin:26px 0 0;display:grid;grid-template-columns:repeat(2,1fr);column-gap:20px;font:16px/1.6 ui-monospace,monospace}
+.move{display:grid;grid-template-columns:2em 1fr 1fr;align-items:center;border-top:1px solid var(--line)}
+.move button{font:inherit;height:34px;background:transparent;border:0;padding:0 3px;text-align:left}
+.move button:hover,.move [aria-current=true]{background:#eed39d}
+article{max-width:760px;margin:auto}
+section{border-top:1px solid var(--line);padding:32px 0 20px}
+code,pre{font:14px/1.6 ui-monospace,monospace;overflow-wrap:anywhere}pre{white-space:pre-wrap;padding:16px;background:#edf0e6;border-left:3px solid var(--teal)}
+footer{border-top:1px solid var(--line);border-bottom:0;margin-top:24px}
+@media(max-width:790px){main{grid-template-columns:1fr;gap:28px;margin:32px 0}.moves{margin-top:22px;column-gap:10px;font-size:14px}body{font-size:16px}h1{font-size:46px}.links{gap:13px}}
+@media(max-width:365px){.moves{grid-template-columns:1fr}button{min-width:32px}.controls output{font-size:13px}}
+</style>
+</head>
+<body>
+<header><a href="https://apiros3.github.io/">Tadayoshi Kamegai</a><a href="https://github.com/Apiros3/stalemate19">GitHub ↗</a></header>
+<main>
+<div>
+<div class="label">Chess &nbsp; / &nbsp; Lean 4</div>
+<h1>The shortest stalemate in chess</h1>
+<p><strong>The shortest possible stalemate in chess occurs on White’s tenth move.</strong> From the standard starting position, that takes 19 plies, one ply for each move by either player.</p>
+<div class="links"><a class="cta" href="#proof">Why no shorter game works</a><a href="#verify">Verify in Lean</a></div>
+<div class="moves" id="moves" aria-label="Game moves"><div class="move"><span>1.</span><button>e3</button><button>a5</button></div>
+<div class="move"><span>2.</span><button>Qh5</button><button>Ra6</button></div>
+<div class="move"><span>3.</span><button>Qxa5</button><button>h5</button></div>
+<div class="move"><span>4.</span><button>Qxc7</button><button>Rah6</button></div>
+<div class="move"><span>5.</span><button>h4</button><button>f6</button></div>
+<div class="move"><span>6.</span><button>Qxd7+</button><button>Kf7</button></div>
+<div class="move"><span>7.</span><button>Qxb7</button><button>Qd3</button></div>
+<div class="move"><span>8.</span><button>Qxb8</button><button>Qh7</button></div>
+<div class="move"><span>9.</span><button>Qxc8</button><button>Kg6</button></div>
+<div class="move"><span>10.</span><button>Qe6</button></div>
+</div>
+</div>
+<figure>
+<div id="board" role="img" aria-label="Final position after 10.Qe6, Black stalemated" tabindex="0"><span class=""></span><span class="dark "></span><span class="last"></span><span class="dark "></span><span class=""></span><span class="dark ">♝︎</span><span class="">♞︎</span><span class="dark ">♜︎</span><span class="dark "></span><span class=""></span><span class="dark "></span><span class=""></span><span class="dark ">♟︎</span><span class=""></span><span class="dark ">♟︎</span><span class="">♛︎</span><span class=""></span><span class="dark "></span><span class=""></span><span class="dark "></span><span class="white last">♛︎</span><span class="dark ">♟︎</span><span class="">♚︎</span><span class="dark ">♜︎</span><span class="dark "></span><span class=""></span><span class="dark "></span><span class=""></span><span class="dark "></span><span class=""></span><span class="dark "></span><span class="">♟︎</span><span class=""></span><span class="dark "></span><span class=""></span><span class="dark "></span><span class=""></span><span class="dark "></span><span class=""></span><span class="dark white ">♟︎</span><span class="dark "></span><span class=""></span><span class="dark "></span><span class=""></span><span class="dark white ">♟︎</span><span class=""></span><span class="dark "></span><span class=""></span><span class="white ">♟︎</span><span class="dark white ">♟︎</span><span class="white ">♟︎</span><span class="dark white ">♟︎</span><span class=""></span><span class="dark white ">♟︎</span><span class="white ">♟︎</span><span class="dark "></span><span class="dark white ">♜︎</span><span class="white ">♞︎</span><span class="dark white ">♝︎</span><span class=""></span><span class="dark white ">♚︎</span><span class="white ">♝︎</span><span class="dark white ">♞︎</span><span class="white ">♜︎</span></div>
+<div class="controls"><button id="start" aria-label="Starting position">⇤</button><button id="prev" aria-label="Previous ply">←</button><output id="status" aria-live="polite">19 / 19 · 10.Qe6</output><button id="next" aria-label="Next ply">→</button><button id="end" aria-label="Final position">⇥</button></div>
+<figcaption><a href="https://www.ozproblems.com/walkabout/walkabout2021/feb27">Sam Loyd, <i>Le Sphinx</i> (1866)</a></figcaption>
+</figure>
+</main>
+<article>
+<section>
+<h2>After 10. Qe6</h2>
+<p>Black’s pawn on f6 shields the king on g6 from the white queen. Moving the pawn would expose the king to check. Black’s pieces occupy five neighbouring squares. White’s queen covers f5 and f7, and the pawn on h4 covers g5. With no legal move and the king out of check, Black is stalemated.</p>
+<p>Lean checks <a href="https://github.com/Apiros3/stalemate19/blob/main/Stalemate/Chess/Loyd.lean">the complete game</a> directly by kernel reduction.</p>
+</section>
+<section id="proof">
+<h2>Why no shorter game works</h2>
+<p>The key observation is that four moves can return the board to its starting position. Play <strong>1. Nf3 Nf6 2. Ng1 Ng8</strong> before any shorter game. Repeating this sequence would turn any stalemate in fewer than 19 plies into one at 15, 16, 17 or 18 plies.</p>
+<p>The proof groups those four lengths into two exhaustive searches. Lean checks that the search covers every candidate, that each pruning rule preserves possible solutions, and that neither search finds a stalemate.</p>
+<p>The <a href="https://github.com/Apiros3/stalemate19/blob/main/Stalemate/Chess/Rules.lean">move rules</a> track king safety, castling rights, en passant and promotion. Repetition counts, draw claims and move clocks are omitted. Adding rules that stop games earlier can only restrict the histories considered for the lower bound.</p>
+<p><a href="https://github.com/Apiros3/stalemate19/blob/main/docs/proof.md">Read the proof guide</a></p>
+</section>
+<section id="verify">
+<h2>Verify the result</h2>
+<pre>SprintForest.checked : Chess.LeastStalemate 19</pre>
+<p>On Linux x86-64 or WSL2, install Lean 4.19.0 with its native compiler, Python 3.10 or later, Bash and GNU Coreutils. Run these commands from the repository root.</p>
+<pre>sha256sum --quiet -c SHA256SUMS
+JOBS=6 ./verify all</pre>
+<p>The <a href="https://github.com/Apiros3/stalemate19/blob/main/docs/verification.md">full verification</a> took about six hours on an Intel Core Ultra 7 265U using six workers for setup and ten for the search.</p>
+<p>The <a href="https://github.com/Apiros3/stalemate19/blob/main/evidence/2026-12-24/SprintForest.log">final theorem</a> also uses <code>Lean.ofReduceBool</code> for native computation. This places the Lean compiler, linked native code, toolchain and runtime in the trusted base alongside the kernel.</p>
+<div class="links"><a href="https://github.com/Apiros3/stalemate19/blob/main/evidence/2026-12-24/SprintForest.lean">Inspect the final proof</a><a href="https://github.com/Apiros3/stalemate19/blob/main/evidence/2026-12-24/CheckResult.log">View the verification log</a></div>
+</section>
+<section><h2>Related work</h2>
+<p>In parallel, <a href="https://richardbean.id.au/chess/stalemates.html">Richard Bean’s project</a> obtained the same lower bound with <a href="https://github.com/RichardBean/shortest-stalemate">C++ and Rust searches</a> and reported 183,469 games ending in stalemate after 19 plies, reaching 14 final positions.</p>
+</section>
+</article>
+<footer><span>Tadayoshi Kamegai · 2026</span><a href="https://github.com/Apiros3/stalemate19/blob/main/CITATION.cff">Cite this project</a></footer>
+<script>
+const states=[["rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",null,null],["rnbqkbnr/pppppppp/8/8/8/4P3/PPPP1PPP/RNBQKBNR","e2","e3"],["rnbqkbnr/1ppppppp/8/p7/8/4P3/PPPP1PPP/RNBQKBNR","a7","a5"],["rnbqkbnr/1ppppppp/8/p6Q/8/4P3/PPPP1PPP/RNB1KBNR","d1","h5"],["1nbqkbnr/1ppppppp/r7/p6Q/8/4P3/PPPP1PPP/RNB1KBNR","a8","a6"],["1nbqkbnr/1ppppppp/r7/Q7/8/4P3/PPPP1PPP/RNB1KBNR","h5","a5"],["1nbqkbnr/1pppppp1/r7/Q6p/8/4P3/PPPP1PPP/RNB1KBNR","h7","h5"],["1nbqkbnr/1pQpppp1/r7/7p/8/4P3/PPPP1PPP/RNB1KBNR","a5","c7"],["1nbqkbnr/1pQpppp1/7r/7p/8/4P3/PPPP1PPP/RNB1KBNR","a6","h6"],["1nbqkbnr/1pQpppp1/7r/7p/7P/4P3/PPPP1PP1/RNB1KBNR","h2","h4"],["1nbqkbnr/1pQpp1p1/5p1r/7p/7P/4P3/PPPP1PP1/RNB1KBNR","f7","f6"],["1nbqkbnr/1p1Qp1p1/5p1r/7p/7P/4P3/PPPP1PP1/RNB1KBNR","c7","d7"],["1nbq1bnr/1p1Qpkp1/5p1r/7p/7P/4P3/PPPP1PP1/RNB1KBNR","e8","f7"],["1nbq1bnr/1Q2pkp1/5p1r/7p/7P/4P3/PPPP1PP1/RNB1KBNR","d7","b7"],["1nb2bnr/1Q2pkp1/5p1r/7p/7P/3qP3/PPPP1PP1/RNB1KBNR","d8","d3"],["1Qb2bnr/4pkp1/5p1r/7p/7P/3qP3/PPPP1PP1/RNB1KBNR","b7","b8"],["1Qb2bnr/4pkpq/5p1r/7p/7P/4P3/PPPP1PP1/RNB1KBNR","d3","h7"],["2Q2bnr/4pkpq/5p1r/7p/7P/4P3/PPPP1PP1/RNB1KBNR","b8","c8"],["2Q2bnr/4p1pq/5pkr/7p/7P/4P3/PPPP1PP1/RNB1KBNR","f7","g6"],["5bnr/4p1pq/4Qpkr/7p/7P/4P3/PPPP1PP1/RNB1KBNR","c8","e6"]];
+const board=document.querySelector('#board'),buttons=Array.from(document.querySelectorAll('.move button'));
+let ply=19;
+function draw(n){
+  ply=Math.min(19,Math.max(0,n));
+  const [fen,from,to]=states[ply], symbols='kqrbnp', glyphs='♚♛♜♝♞♟';
+  const squares=fen.replaceAll('/','').replace(/[1-8]/g,d=>' '.repeat(Number(d)));
+  board.replaceChildren();
+  for(let i=0;i<64;i++){
+    const piece=squares[i], f='abcdefgh'[i%8],r=8-Math.floor(i/8),sq=f+r;
+    const cell=document.createElement('span');
+    if((i%8+8-r)%2)cell.classList.add('dark');
+    if(piece!==piece.toLowerCase())cell.classList.add('white');
+    if(sq===to||sq===from)cell.classList.add('last');
+    if(piece!==' ')cell.textContent=glyphs[symbols.indexOf(piece.toLowerCase())]+'\uFE0E';
+    if(i%8===0){let a=document.createElement('small');a.className='rank';a.textContent=r;cell.append(a)}
+    if(r===1){let a=document.createElement('small');a.textContent=f;cell.append(a)}
+    board.append(cell);
+  }
+  buttons.forEach((b,k)=>b.setAttribute('aria-current',k+1===ply?'true':'false'));
+  let name=ply ? Math.ceil(ply/2)+(ply%2?'.':'...')+buttons[ply-1].textContent : 'Start';
+  document.querySelector('#status').textContent=ply+' / 19 · '+name;
+  board.setAttribute('aria-label',name+(ply===19?', Black stalemated':'')+'. Position: '+fen);
+  for (const id of ['start','prev'])document.getElementById(id).disabled=ply===0;
+  for (const id of ['next','end'])document.getElementById(id).disabled=ply===19;
+}
+buttons.forEach((b,i)=>b.onclick=()=>draw(i+1));
+for (const [id,fn] of Object.entries({start:()=>0,prev:()=>ply-1,next:()=>ply+1,end:()=>19}))document.getElementById(id).onclick=()=>draw(fn());
+board.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();draw(ply+(e.key==='ArrowLeft'?-1:1))}});
+draw(19);
+</script>
+</body>
+</html>
