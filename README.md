@@ -8,6 +8,8 @@ This repository contains a Lean 4 proof of the minimum under the [formalized che
 SprintForest.checked : Chess.LeastStalemate 19
 ```
 
+[Replay Sam Loyd’s game](https://apiros3.github.io/stalemate19/) · [Cite this project](CITATION.cff) · [MIT license](LICENSE)
+
 ## A game that reaches the minimum
 
 [Sam Loyd, *Le Sphinx* (1866)](https://www.ozproblems.com/walkabout/walkabout2021/feb27)

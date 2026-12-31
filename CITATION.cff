@@ -8,6 +8,7 @@ authors:
     given-names: Tadayoshi
     orcid: "https://orcid.org/0000-0002-2199-592X"
 repository-code: "https://github.com/Apiros3/stalemate19"
+url: "https://apiros3.github.io/stalemate19/"
 abstract: >-
   The shortest possible stalemate in chess occurs on White’s tenth move.
   From the standard starting position, that takes 19 plies, one ply for
